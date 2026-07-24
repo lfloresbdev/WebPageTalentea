@@ -7,16 +7,16 @@ function Testimonios() {
   const { showAll, toggleShowAll, testimonios } = UsarListaTestimonios();
 
   return (
-    <main id="testimonios" className="cuerpo-testimonio px-8 pb-8 mx-auto content-center scroll-mt-36">
-      <div className="cabecera-de-testimonios mx-auto px-4">
-        <h2 className="text-3xl font-bold mb-8 text-sky-700 w-115"><a className="underline decoration-pink-500 decoration-3 underline-offset-15">Lo q</a>ue dicen nuestros <span className="text-pink-500">talentos</span></h2>
+    <main id="testimonios" className="cuerpo-testimonio px-8 mx-auto min-h-[100dvh] lg:min-h-0 lg:h-[calc(100vh-116px)] flex flex-col justify-start lg:pt-8 scroll-mt-30 snap-start">
+      <div className="cabecera-de-testimonios pl-4 pr-4 lg:pr-0">
+        <h2 className="text-2xl md:text-3xl font-bold mb-8 text-sky-700 w-full"><a className="underline decoration-pink-500 decoration-3 underline-offset-15">Lo q</a>ue dicen nuestros <span className="text-pink-500">talentos</span></h2>
       </div>
 
       <div className="testimonios pt-10 mx-auto px-4 flex flex-wrap gap-9 items-center justify-center">
         {testimonios.slice(0, 2).map((t, i) => (
           <div
             key={t.id}
-            className={`w-128.5 h-50.25 flex gap-3 animate-fade-in [--animate-delay:${i * 200}ms]`}
+            className={`w-full max-w-lg lg:w-128.5 lg:h-50.25 flex flex-col sm:flex-row gap-3 animate-fade-in [--animate-delay:${i * 200}ms]`}
           >
             <div className="foto-testimonio">
               <FaUser className="size-30 text-sky-700" />
@@ -33,7 +33,7 @@ function Testimonios() {
           testimonios.slice(2).map((t, i) => (
             <div
               key={t.id}
-              className={`w-128.5 h-50.25 flex gap-3 animate-fade-in [--animate-delay:${i * 200}ms]`}
+              className={`w-full max-w-lg lg:w-128.5 lg:h-50.25 flex flex-col sm:flex-row gap-3 animate-fade-in [--animate-delay:${i * 200}ms]`}
             >
               <div className="foto-testimonio">
                 <FaUser className="size-30 text-sky-700" />
@@ -48,7 +48,7 @@ function Testimonios() {
 
         <button
           onClick={toggleShowAll}
-          className="w-full text-sky-700 -mt-35 font-bold cursor-pointer hover:text-pink-500 transition-colors flex items-center justify-center gap-2"
+          className="w-full text-sky-700 -mt-10 lg:-mt-35 font-bold cursor-pointer hover:text-pink-500 transition-colors flex items-center justify-center gap-2"
         >
           {showAll ? "Ver menos testimonios" : "Ver más testimonios"}
           <IoIosArrowDown className={`size-6 transition-transform duration-300 ${showAll ? "rotate-180" : ""}`} />
@@ -56,17 +56,17 @@ function Testimonios() {
       </div>
 
       <div className="footer-testimonios mx-auto px-4 flex relative items-center justify-center gap-10">
-        <div className="bg-sky-700 w-176.5 h-59 rounded-lg p-6">
-          <h1 className="text-white font-bold text-3xl w-87 mb-3">¿Listos para su próximo desafío profesional?</h1>
-          <p className="text-white font-light text-sm w-74 mb-3">Postula ahora y da el siguiente paso a tu carrera o experiencia laboral</p>
-          <a href="#landing" className="w-48.5 group px-4 rounded font-bold bg-white border-2 border-sky-700 text-sky-700 hover:bg-sky-700 hover:text-white flex items-center">
+        <div className="bg-sky-700 w-full max-w-2xl lg:w-176.5 lg:h-59 rounded-lg p-6">
+          <h1 className="text-white font-bold text-xl lg:text-3xl w-full lg:w-87 mb-3">¿Listos para su próximo desafío profesional?</h1>
+          <p className="text-white font-light text-sm w-full lg:w-74 mb-3">Postula ahora y da el siguiente paso a tu carrera o experiencia laboral</p>
+          <a href="#landing" className="w-full sm:w-auto lg:w-48.5 group px-4 rounded font-bold bg-white border-2 border-sky-700 text-sky-700 hover:bg-sky-700 hover:text-white flex items-center">
             Postula Ahora
             <IoIosArrowDropright className="pl-3 size-12 text-sky-700 group-hover:text-white" />
           </a>
         </div>
 
-        <div className="size-50 relative -ml-60 z-10">
-          <img src={iconoTalentea} alt="Icono Talentea" />
+        <div className="size-40 lg:size-50 relative -ml-10 lg:-ml-60 z-10">
+          <img src={iconoTalentea} alt="Icono Talentea" className="w-full h-full object-contain" />
         </div>
       </div>
     </main>

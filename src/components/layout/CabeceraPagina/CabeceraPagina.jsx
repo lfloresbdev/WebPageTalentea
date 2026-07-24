@@ -1,20 +1,37 @@
+import { useState } from 'react';
 import { useNavigationIndicator } from '../../../hooks/UsarIndicadorNavegacion';
 import { navItems } from '../../../config/navegacion';
 import logoBlanco from '../../../assets/images/PerfilBlancoTransparenteTalentea.pe.png'
+import { IoMenu, IoClose } from "react-icons/io5";
 
 function CabeceraPagina() {
   const sectionIds = navItems.map((item) => item.href.slice(1));
   const { indicatorStyle, ulRef, liRefs, updateIndicator } =
     useNavigationIndicator(sectionIds);
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const handleNavClick = (index) => {
+    updateIndicator(index);
+    setMenuOpen(false);
+  };
 
   return (
-    <header className="sticky top-0 z-50 bg-white shadow-sm py-4 px-4 flex flex-wrap items-center gap-10 justify-between">
-      <div className="logo w-50">
-        <img src={logoBlanco} alt="Logo de Talentea"/>
+    <header className="sticky top-0 z-50 bg-white shadow-sm py-4 px-4 flex items-center gap-4 lg:gap-10 justify-between">
+      <div className="logo w-36 lg:w-50">
+        <img src={logoBlanco} alt="Logo de Talentea" className="max-w-full h-auto"/>
       </div>
-      <div className="flex gap-10 items-center text-center">
-        <div className="navegacion w-157">
-          <ul ref={ulRef} className="flex gap-10 relative py-3">
+
+      <button
+        className="lg:hidden text-sky-700 p-2"
+        onClick={() => setMenuOpen(!menuOpen)}
+        aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}
+      >
+        {menuOpen ? <IoClose size={32}/> : <IoMenu size={32}/>}
+      </button>
+
+      <div className="hidden lg:flex gap-5 lg:gap-10 items-center text-center">
+        <div className="navegacion">
+          <ul ref={ulRef} className="flex gap-5 lg:gap-10 relative py-3">
             {navItems.map((item, index) => (
               <li
                 key={index}
@@ -22,7 +39,7 @@ function CabeceraPagina() {
                 onClick={() => updateIndicator(index)}
                 className="cursor-pointer"
               >
-                <a href={item.href} className="text-sky-700 font-bold">
+                <a href={item.href} className="text-sky-700 font-bold whitespace-nowrap">
                   {item.label}
                 </a>
               </li>
@@ -33,10 +50,32 @@ function CabeceraPagina() {
             />
           </ul>
         </div>
-        <div className="boton-postula w-47">
-          <a href="#landing" className="bg-pink-500 text-white font-bold py-2.5 px-6 rounded-3xl hover:bg-pink-600 animate-cta-pulse">POSTULA AHORA</a>
+        <div className="boton-postula">
+          <a href="#landing" className="bg-pink-500 text-white font-bold py-2.5 px-6 rounded-3xl hover:bg-pink-600 animate-cta-pulse whitespace-nowrap">POSTULA AHORA</a>
         </div>
       </div>
+
+      {menuOpen && (
+        <div className="lg:hidden absolute top-full left-0 w-full bg-white shadow-md py-4 px-4 flex flex-col gap-4 border-t border-gray-100">
+          {navItems.map((item, index) => (
+            <a
+              key={index}
+              href={item.href}
+              onClick={() => handleNavClick(index)}
+              className="text-sky-700 font-bold text-lg py-2 hover:text-pink-500 transition-colors"
+            >
+              {item.label}
+            </a>
+          ))}
+          <a
+            href="#landing"
+            onClick={() => setMenuOpen(false)}
+            className="bg-pink-500 text-white font-bold py-3 px-6 rounded-3xl text-center hover:bg-pink-600 transition-colors"
+          >
+            POSTULA AHORA
+          </a>
+        </div>
+      )}
     </header>
   );
 }

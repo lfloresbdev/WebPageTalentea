@@ -1,13 +1,13 @@
 function MisionVision() {
     return (
-        <main id="mision-vision" className="cuerpo-testimonio px-8 pb-8 h-150 mx-auto flex flex-col items-center scroll-mt-36 justify-center">
-            <div className="mision text-center w-100 flex flex-col items-center">
-                <h2 className="text-3xl font-bold mb-4 text-sky-700">Nuest<a className="underline decoration-sky-700 decoration-3 underline-offset-15">ra m</a>isión</h2>
-                <p className="text-neutral-600 text-2xl mb-10 text-justify w-150">Impulsamos el crecimiento de las organizaciones identificando y conectando talento con potencial, experiencia y compromiso, generando oportunidades que beneficien tanto a las empresas como a las personas.</p>
+        <main id="mision-vision" className="cuerpo-testimonio px-4 sm:px-8 pt-8 lg:py-0 lg:pt-8 min-h-[100dvh] lg:min-h-0 lg:h-[calc(100vh-116px)] mx-auto flex flex-col items-center justify-start scroll-mt-32 snap-start gap-8">
+            <div className="mision text-center w-full max-w-4xl flex flex-col items-center">
+                <h2 className="text-2xl md:text-3xl font-bold mb-4 text-sky-700">Nuest<a className="underline decoration-sky-700 decoration-3 underline-offset-15">ra m</a>isión</h2>
+                <p className="text-neutral-600 text-lg lg:text-2xl mb-10 text-justify w-full max-w-2xl lg:w-150">Impulsamos el crecimiento de las organizaciones identificando y conectando talento con potencial, experiencia y compromiso, generando oportunidades que beneficien tanto a las empresas como a las personas.</p>
             </div>
-            <div className="vision text-center w-100 flex flex-col items-center">
-                <h2 className="text-3xl font-bold mb-4 text-sky-700">Nuest<a className="underline decoration-sky-700 decoration-3 underline-offset-15">ra v</a>isión</h2>
-                <p className="text-neutral-600 text-2xl text-justify w-150">Construir un futuro donde cada organización encuentre el talento que necesita y cada persona tenga la oportunidad de desarrollar su máximo potencial profesional.</p>
+            <div className="vision text-center w-full max-w-4xl flex flex-col items-center">
+                <h2 className="text-2xl md:text-3xl font-bold mb-4 text-sky-700">Nuest<a className="underline decoration-sky-700 decoration-3 underline-offset-15">ra v</a>isión</h2>
+                <p className="text-neutral-600 text-lg lg:text-2xl text-justify w-full max-w-2xl lg:w-150">Construir un futuro donde cada organización encuentre el talento que necesita y cada persona tenga la oportunidad de desarrollar su máximo potencial profesional.</p>
             </div>
             <p className="text-center mt-12">
                 <a

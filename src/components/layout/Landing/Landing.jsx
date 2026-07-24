@@ -11,11 +11,11 @@ function Landing() {
     } = UsarFormularioLanding()
 
     return (
-        <div id="landing" className="cuerpo-landing pb-8 h-156 mt-8 scroll-mt-42">
+        <div id="landing" className="cuerpo-landing min-h-[100dvh] md:min-h-0 md:h-[calc(100vh-116px)] scroll-mt-42 snap-start flex flex-col justify-start lg:pt-8">
             <div className="bg-gray-50/35 inset-shadow-sm shadow-xl rounded-xl p-12 max-w-lg mx-auto">
                 {exito ? (
                     <div className="text-center">
-                        <h1 className="landing-title text-5xl font-bold text-sky-700 mb-6">
+                        <h1 className="landing-title text-3xl md:text-4xl lg:text-5xl font-bold text-sky-700 mb-6">
                             ¡Registro Exitoso!
                         </h1>
                         <p className="text-gray-600">
@@ -24,7 +24,7 @@ function Landing() {
                     </div>
                 ) : (
                     <>
-                        <h1 className="landing-title text-5xl font-bold text-sky-700 text-center mb-6">
+                        <h1 className="landing-title text-3xl md:text-4xl lg:text-5xl font-bold text-sky-700 text-center mb-6">
                             Regístrate Ahora
                         </h1>
                         <form className="formulario-landing flex flex-col gap-4" onSubmit={handleSubmit}>

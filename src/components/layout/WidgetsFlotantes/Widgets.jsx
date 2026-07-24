@@ -26,17 +26,17 @@ function Widgets() {
                 href="https://wa.me/51960489524"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="card-wsp w-50 bg-green-500 px-4 py-2 rounded-lg flex items-center gap-3 transition-all duration-300 hover:scale-105 hover:shadow-lg"
+                className="card-wsp w-44 md:w-50 bg-green-500 px-4 py-2 rounded-lg flex items-center gap-3 transition-all duration-300 hover:scale-105 hover:shadow-lg"
             >
                 <SiWhatsapp className="size-8 text-white" />
                 <div className="flex flex-col">
                     <p className="text-sm text-white font-bold -mb-2">ESCRIBENOS AL</p>
-                    <p className="text-2xl text-white font-bold">WHATSAPP</p>
+                    <p className="text-xl md:text-2xl text-white font-bold">WHATSAPP</p>
                 </div>
             </a>
             <a
                 href="tel:+51960489524"
-                className={`card-llamada w-50 px-4 py-2 rounded-lg flex items-center gap-1 transition-all duration-300 hover:scale-105 hover:shadow-lg ${
+                className={`card-llamada w-44 md:w-50 px-4 py-2 rounded-lg flex items-center gap-1 transition-all duration-300 hover:scale-105 hover:shadow-lg ${
                     isFooterVisible ? "bg-white" : "bg-sky-700"
                 }`}
             >
@@ -48,7 +48,7 @@ function Widgets() {
                     <p className={`text-sm font-bold -mb-2 ${
                         isFooterVisible ? "text-sky-700" : "text-white"
                     }`}>LLÁMANOS AL</p>
-                    <p className="text-2xl text-pink-500 font-bold">960489524</p>
+                    <p className="text-xl md:text-2xl text-pink-500 font-bold">960489524</p>
                 </div>
             </a>
         </main>
