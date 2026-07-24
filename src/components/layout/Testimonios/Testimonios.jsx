@@ -1,6 +1,7 @@
 import { IoIosArrowDropright, IoIosArrowDown } from "react-icons/io";
 import { FaUser } from "react-icons/fa";
 import { UsarListaTestimonios } from "../../../hooks/UsarListaTestimonios";
+import iconoTalentea from '../../../assets/images/IconoTransparenteTalentea.pe.png'
 
 function Testimonios() {
   const { showAll, toggleShowAll, testimonios } = UsarListaTestimonios();
@@ -65,7 +66,7 @@ function Testimonios() {
         </div>
 
         <div className="size-50 relative -ml-60 z-10">
-          <img src="src/assets/images/IconoTransparenteTalentea.pe.png" alt="Icono Talentea" />
+          <img src={iconoTalentea} alt="Icono Talentea" />
         </div>
       </div>
     </main>
