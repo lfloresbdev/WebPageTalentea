@@ -1,5 +1,6 @@
 import { useNavigationIndicator } from '../../../hooks/UsarIndicadorNavegacion';
 import { navItems } from '../../../config/navegacion';
+import logoBlanco from '../../../assets/images/PerfilBlancoTransparenteTalentea.pe.png'
 
 function CabeceraPagina() {
   const sectionIds = navItems.map((item) => item.href.slice(1));
@@ -9,7 +10,7 @@ function CabeceraPagina() {
   return (
     <header className="sticky top-0 z-50 bg-white shadow-sm py-4 px-4 flex flex-wrap items-center gap-10 justify-between">
       <div className="logo w-50">
-        <img src="src/assets/images/PerfilBlancoTransparenteTalentea.pe.png" alt="Logo de Talentea"/>
+        <img src={logoBlanco} alt="Logo de Talentea"/>
       </div>
       <div className="flex gap-10 items-center text-center">
         <div className="navegacion w-157">

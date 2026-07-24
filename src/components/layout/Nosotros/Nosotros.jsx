@@ -1,5 +1,6 @@
 import { FaCheckCircle } from "react-icons/fa";
 import { IoIosArrowDropright } from "react-icons/io";
+import imagenNosotros from '../../../assets/images/ImagenDeNosotros.png.jpeg'
 
 function Nosotros() {
   return (
@@ -57,7 +58,7 @@ function Nosotros() {
         </div>
 
         <div className="contenido-derecho w-140 flex flex-col relative right-5 top-30 z-10">
-            <img src="src/assets/images/ImagenDeNosotros.png.jpeg" alt="Imagen de nosotros" className="mt-auto"/>
+            <img src={imagenNosotros} alt="Imagen de nosotros" className="mt-auto"/>
         </div>
 
     </main>

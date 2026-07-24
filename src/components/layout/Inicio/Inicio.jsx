@@ -1,4 +1,6 @@
 import { IoIosArrowDropright } from "react-icons/io";
+import estrella from '../../../assets/images/IconoEstrellaTransparente.png'
+import imagenInicio from '../../../assets/images/ImagenDeInicio.png'
 
 function Inicio() {
   return (
@@ -8,7 +10,7 @@ function Inicio() {
 
         <div className="titulo-inicio relative animate-fade-in">
           <h2 className="text-6xl mb-8 text-sky-700 w-150 font-display">CONECTAMOS <span className="text-pink-500">TALENTO</span> CON OPORTUNIDADES</h2>
-          <img src="src/assets/images/IconoEstrellaTransparente.png" alt="Estrella" className="absolute -top-2 right-27 size-20 animate-[spin_8s_linear_infinite]"/>
+          <img src={estrella} alt="Estrella" className="absolute -top-2 right-27 size-20 animate-[spin_8s_linear_infinite]"/>
         </div>
 
         <div className="descripcion-inicio animate-fade-in [--animate-delay:200ms]">
@@ -35,7 +37,7 @@ function Inicio() {
       </div>
 
       <div className="contenido-derecho size-290 relative -right-20 top-29.5 z-10">
-        <img src="src/assets/images/ImagenDeInicio.png" alt="Imagen de inicio" className="w-full h-auto"/>
+        <img src={imagenInicio} alt="Imagen de inicio" className="w-full h-auto"/>
       </div>
 
     </main>
