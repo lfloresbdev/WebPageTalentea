@@ -21,7 +21,7 @@ function Nosotros() {
                     </li>
                     <li className="flex items-center gap-3 text-2xl">
                         <FaCheckCircle className="size-9 text-pink-500 shrink-0" />
-                        <span>Acompañamineto en cada parte del proceso</span>
+                        <span>Acompañamiento en cada parte del proceso</span>
                     </li>
                     <li className="flex items-center gap-3 text-2xl">
                         <FaCheckCircle className="size-9 text-pink-500 shrink-0" />
@@ -36,9 +36,18 @@ function Nosotros() {
 
             </div>
             
+            <p className="text-left mb-6">
+                <a
+                    href="#landing"
+                    className="inline-block text-lg font-semibold text-pink-500 hover:text-pink-600 hover:underline transition-all duration-300"
+                >
+                    ¿Listo para el próximo paso? Postula aquí →
+                </a>
+            </p>
+
             <div className="boton-nosotros">
 
-                <a href="#testimonios" className="w-52 group px-4 rounded font-bold bg-pink-500 border-2 border-pink-500 text-white hover:bg-pink-600 hover:text-whitw flex items-center">
+                <a href="#testimonios" className="w-52 group px-4 rounded font-bold bg-pink-500 border-2 border-pink-500 text-white hover:bg-pink-600 hover:text-white   flex items-center">
                     Conocenos más
                     <IoIosArrowDropright className="pl-3 size-12 text-white group-hover:text-white"/>
                 </a>

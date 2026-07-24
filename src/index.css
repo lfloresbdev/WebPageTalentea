@@ -48,6 +48,24 @@
     --radius-2xl: calc(var(--radius) * 1.8);
     --radius-3xl: calc(var(--radius) * 2.2);
     --radius-4xl: calc(var(--radius) * 2.6);
+    --animate-cta-pulse: cta-pulse 0.8s ease-in-out infinite;
+    --animate-arrow-slide: arrow-slide 0.8s ease-in-out infinite;
+}
+
+@keyframes cta-pulse {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(236, 72, 153, 0.6);
+    }
+    50% {
+        transform: scale(1.04);
+        box-shadow: 0 0 0 8px rgba(236, 72, 153, 0.3);
+    }
+}
+
+@keyframes arrow-slide {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(-5px); }
 }
 
 :root {

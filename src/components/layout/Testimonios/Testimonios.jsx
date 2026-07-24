@@ -1,4 +1,4 @@
-import { IoIosArrowDropright } from "react-icons/io";
+import { IoIosArrowDropright, IoIosArrowDown } from "react-icons/io";
 import { FaUser } from "react-icons/fa";
 import { UsarListaTestimonios } from "../../../hooks/UsarListaTestimonios";
 
@@ -12,8 +12,11 @@ function Testimonios() {
       </div>
 
       <div className="testimonios pt-10 mx-auto px-4 flex flex-wrap gap-9 items-center justify-center">
-        {testimonios.slice(0, 2).map((t) => (
-          <div key={t.id} className="w-128.5 h-50.25 flex gap-3">
+        {testimonios.slice(0, 2).map((t, i) => (
+          <div
+            key={t.id}
+            className={`w-128.5 h-50.25 flex gap-3 animate-fade-in [--animate-delay:${i * 200}ms]`}
+          >
             <div className="foto-testimonio">
               <FaUser className="size-30 text-sky-700" />
             </div>
@@ -26,8 +29,11 @@ function Testimonios() {
         ))}
 
         {showAll &&
-          testimonios.slice(2).map((t) => (
-            <div key={t.id} className="w-128.5 h-50.25 flex gap-3">
+          testimonios.slice(2).map((t, i) => (
+            <div
+              key={t.id}
+              className={`w-128.5 h-50.25 flex gap-3 animate-fade-in [--animate-delay:${i * 200}ms]`}
+            >
               <div className="foto-testimonio">
                 <FaUser className="size-30 text-sky-700" />
               </div>
@@ -41,9 +47,10 @@ function Testimonios() {
 
         <button
           onClick={toggleShowAll}
-          className="w-full text-sky-700 -mt-35 font-bold underline decoration-sky-700 underline-offset-4 cursor-pointer hover:text-pink-500 transition-colors"
+          className="w-full text-sky-700 -mt-35 font-bold cursor-pointer hover:text-pink-500 transition-colors flex items-center justify-center gap-2"
         >
           {showAll ? "Ver menos testimonios" : "Ver más testimonios"}
+          <IoIosArrowDown className={`size-6 transition-transform duration-300 ${showAll ? "rotate-180" : ""}`} />
         </button>
       </div>
 
