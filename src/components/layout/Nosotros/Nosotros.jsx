@@ -47,7 +47,7 @@ function Nosotros() {
             <p className="text-left mb-6">
                 <a
                     href="#landing"
-                    className="inline-block text-lg font-semibold text-pink-500 hover:text-pink-600 hover:underline transition-all duration-300"
+                    className="inline-block text-base sm:text-lg font-semibold text-pink-500 hover:text-pink-600 hover:underline transition-all duration-300"
                 >
                     ¿Listo para el próximo paso? Postula aquí →
                 </a>
