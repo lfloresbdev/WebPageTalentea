@@ -4,9 +4,9 @@ import imagenInicio from '../../../assets/images/ImagenDeInicio.png'
 
 function Inicio() {
   return (
-    <main id="inicio" className="cuerpo-inicio w-full min-h-[100dvh] lg:min-h-0 lg:h-[calc(100vh-116px)] px-5 lg:pl-8 lg:pr-0 flex flex-col-reverse lg:flex-row items-center lg:items-start justify-center lg:justify-between gap-10 lg:pt-8 scroll-mt-50 snap-start">
+    <main id="inicio" className="cuerpo-inicio w-full min-h-[100dvh] lg:min-h-0 lg:h-[calc(100vh-116px)] px-5 lg:pl-8 lg:pr-0 flex flex-col lg:flex-row items-center lg:items-start justify-center lg:justify-between gap-10 lg:pt-8 scroll-mt-50 snap-start">
       
-      <div className="contenido-izquierdo mt-0">
+      <div className="contenido-izquierdo mt-5 lg:mt-0">
 
         <div className="titulo-inicio relative animate-fade-in">
           <h2 className="text-4xl lg:text-6xl mb-8 text-sky-700 w-full lg:w-150 font-display">CONECTAMOS <span className="text-pink-500">TALENTO</span> CON OPORTUNIDADES</h2>
@@ -20,7 +20,7 @@ function Inicio() {
 
         </div>
 
-        <div className="botones-inicio flex flex-col sm:flex-row gap-4 mt-10 animate-slide-up [--animate-delay:400ms]">
+        <div className="botones-inicio flex flex-col sm:flex-row gap-4 mt-10 items-start animate-slide-up [--animate-delay:400ms]">
           
           <a href="#vacantes" className="group px-4 rounded font-bold bg-pink-500 border-2 border-pink-500 text-white hover:bg-pink-600 hover:text-white hover:border-pink-600 flex items-center">
             Ver Vacantes
@@ -36,8 +36,8 @@ function Inicio() {
 
       </div>
 
-      <div className="contenido-derecho w-full lg:w-1/2 max-w-md lg:max-w-none relative lg:self-end z-10">
-        <img src={imagenInicio} alt="Imagen de inicio" className="w-full h-auto"/>
+      <div className="contenido-derecho w-full lg:w-1/2 max-w-md lg:max-w-none relative self-end lg:self-end -mr-5 lg:mr-0 z-10 -mt-30 lg:mt-0">
+        <img src={imagenInicio} alt="Imagen de inicio" className="w-full h-auto max-w-full"/>
       </div>
 
     </main>
