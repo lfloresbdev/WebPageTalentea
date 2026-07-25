@@ -21,7 +21,7 @@ function Vacantes() {
 
       <div className="cards-vacantes grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-10 pt-10">
 
-        <Card className="group bg-gray-50/35 text-white p-4 rounded-lg shadow-md w-full h-full max-w-sm mx-auto text-center items-center transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+        <Card className="group bg-gray-50/35 text-white p-4 rounded-lg shadow-md w-full h-full sm:max-w-sm mx-auto text-center items-center transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
           <IoMdMegaphone className="size-35 text-sky-700 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6"/>
           <h3 className="text-xl lg:text-2xl font-bold text-pink-500 transition-colors duration-300 group-hover:text-pink-400">Practicante de Marketing</h3>
           <p className="text-base lg:text-xl text-neutral-600 w-full">Estrategas, creativos y analistas que hacen crecer marcas</p>
@@ -30,7 +30,7 @@ function Vacantes() {
             </a>
         </Card>
 
-        <Card className="group bg-gray-50/35 text-white p-4 rounded-lg shadow-md w-full h-full max-w-sm mx-auto text-center items-center transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+        <Card className="group bg-gray-50/35 text-white p-4 rounded-lg shadow-md w-full h-full sm:max-w-sm mx-auto text-center items-center transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
           <FaUserTie className="size-35 text-sky-700 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6"/>
           <h3 className="text-xl lg:text-2xl font-bold text-pink-500 transition-colors duration-300 group-hover:text-pink-400">Practicante de Administración</h3>
           <p className="text-base lg:text-xl text-neutral-600 w-full">Talento organizado que asegura el buen funcionamiento</p>
@@ -39,7 +39,7 @@ function Vacantes() {
             </a>
         </Card>
 
-        <Card className="group bg-gray-50/35 text-white p-4 rounded-lg shadow-md w-full h-full max-w-sm mx-auto text-center items-center transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+        <Card className="group bg-gray-50/35 text-white p-4 rounded-lg shadow-md w-full h-full sm:max-w-sm mx-auto text-center items-center transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
           <FaHandHoldingDollar className="size-35 text-sky-700 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6"/>
           <h3 className="text-xl lg:text-2xl font-bold text-pink-500 w-full transition-colors duration-300 group-hover:text-pink-400">Área de Cobranzas</h3>
           <p className="text-base lg:text-xl text-neutral-600 w-full">Personas enfocadas en resultados y gestión efectiva</p>
@@ -48,7 +48,7 @@ function Vacantes() {
             </a>
         </Card>
 
-        <Card className="group bg-gray-50/35 text-white p-4 rounded-lg shadow-md w-full h-full max-w-sm mx-auto text-center items-center transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+        <Card className="group bg-gray-50/35 text-white p-4 rounded-lg shadow-md w-full h-full sm:max-w-sm mx-auto text-center items-center transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
           <LiaUserAstronautSolid className="size-35 text-sky-700 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6"/>
           <h3 className="text-xl lg:text-2xl font-bold text-pink-500 w-full transition-colors duration-300 group-hover:text-pink-400">Área de Supervisión</h3>
           <p className="text-base lg:text-xl text-neutral-600 w-full">Líderes que guían equipos hacia el logro de objetivos</p>

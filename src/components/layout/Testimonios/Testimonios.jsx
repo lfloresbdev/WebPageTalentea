@@ -19,7 +19,7 @@ function Testimonios() {
             className={`w-full max-w-lg lg:w-128.5 lg:h-50.25 flex flex-col sm:flex-row gap-3 animate-fade-in [--animate-delay:${i * 200}ms]`}
           >
             <div className="foto-testimonio">
-              <FaUser className="size-30 text-sky-700" />
+              <FaUser className="size-16 sm:size-30 text-sky-700" />
             </div>
             <div className="contenido-testimonio">
               <p className="text-neutral-600 text-justify">“{t.testimonio}”</p>
@@ -36,7 +36,7 @@ function Testimonios() {
               className={`w-full max-w-lg lg:w-128.5 lg:h-50.25 flex flex-col sm:flex-row gap-3 animate-fade-in [--animate-delay:${i * 200}ms]`}
             >
               <div className="foto-testimonio">
-                <FaUser className="size-30 text-sky-700" />
+                <FaUser className="size-16 sm:size-30 text-sky-700" />
               </div>
               <div className="contenido-testimonio">
                 <p className="text-neutral-600 text-justify">“{t.testimonio}”</p>
@@ -55,7 +55,7 @@ function Testimonios() {
         </button>
       </div>
 
-      <div className="footer-testimonios mx-auto px-4 flex relative items-center justify-center gap-10">
+      <div className="footer-testimonios mx-auto px-4 flex relative items-center justify-center gap-4 sm:gap-10">
         <div className="bg-sky-700 w-full max-w-2xl lg:w-176.5 lg:h-59 rounded-lg p-6">
           <h1 className="text-white font-bold text-xl lg:text-3xl w-full lg:w-87 mb-3">¿Listos para su próximo desafío profesional?</h1>
           <p className="text-white font-light text-sm w-full lg:w-74 mb-3">Postula ahora y da el siguiente paso a tu carrera o experiencia laboral</p>
@@ -65,7 +65,7 @@ function Testimonios() {
           </a>
         </div>
 
-        <div className="size-40 lg:size-50 relative -ml-10 lg:-ml-60 z-10">
+        <div className="size-24 sm:size-40 lg:size-50 relative -ml-10 lg:-ml-60 z-10">
           <img src={iconoTalentea} alt="Icono Talentea" className="w-full h-full object-contain" />
         </div>
       </div>
