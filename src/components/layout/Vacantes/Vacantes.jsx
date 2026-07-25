@@ -7,13 +7,13 @@ import { LiaUserAstronautSolid } from "react-icons/lia";
 
 function Vacantes() {
   return (
-    <main id="vacantes" className="cuerpo-vacantes px-4 sm:px-8 pt-8 min-h-[100dvh] lg:min-h-0 lg:h-[calc(100vh-116px)] mx-auto flex flex-col justify-start lg:pt-0 scroll-mt-38 snap-start">
+    <main id="vacantes" className="cuerpo-vacantes px-4 sm:px-8 pt-8 pb-8 sm:pb-12 min-h-[100dvh] lg:min-h-0 lg:h-[calc(100vh-116px)] mx-auto flex flex-col justify-start lg:pt-0 scroll-mt-38 snap-start">
 
-      <div className="encabezado-vacantes flex flex-col sm:flex-row justify-between items-center mb-11 pl-8">
+      <div className="encabezado-vacantes flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 sm:mb-11 pl-8 gap-4 sm:gap-0">
         
         <h2 className="text-2xl md:text-3xl font-bold text-sky-700"><a className="underline decoration-pink-500 decoration-3 underline-offset-10">Exp</a>lora nuestras áreas</h2>
         
-        <a className="text-xl md:text-2xl font-semibold text-sky-700 flex gap-1.5" href="#">
+        <a className="text-xl md:text-2xl font-semibold text-sky-700 flex gap-1.5 self-end sm:self-auto" href="#">
           Ver todas las áreas <HiArrowNarrowRight className="size-8 text-sky-700"/>
         </a>
         
