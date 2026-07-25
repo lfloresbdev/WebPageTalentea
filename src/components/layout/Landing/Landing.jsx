@@ -11,7 +11,7 @@ function Landing() {
     } = UsarFormularioLanding()
 
     return (
-        <div id="landing" className="cuerpo-landing min-h-[100dvh] md:min-h-0 md:h-[calc(100vh-116px)] scroll-mt-34 snap-start flex flex-col justify-start lg:pt-8">
+        <div id="landing" className="cuerpo-landing md:min-h-0 md:h-[calc(100vh-116px)] scroll-mt-34 snap-start flex flex-col justify-start lg:pt-8 pb-11">
             <div className="bg-gray-50/35 inset-shadow-sm shadow-xl rounded-xl p-12 max-w-lg mx-auto">
                 {exito ? (
                     <div className="text-center">
