@@ -11,7 +11,7 @@ function Nosotros() {
             <div className="titulo-nosotros">
                 <h2 className="text-3xl lg:text-5xl font-bold mb-8 text-sky-700 w-full lg:w-auto lg:whitespace-nowrap">
                   <span className="lg:hidden">
-                    <a className="underline decoration-sky-700 decoration-4 underline-offset-7">¿Por q</a>ué elegir trabajar<br class="sm:hidden"/> con <span className="text-pink-500">Talentea?</span>
+                    <a className="underline decoration-sky-700 decoration-4 underline-offset-7">¿Por q</a>ué elegir trabajar con <span className="text-pink-500">Talentea?</span>
                   </span>
                   <span className="hidden lg:inline">
                     <a className="underline decoration-sky-700 decoration-4 underline-offset-25">¿Por q</a>ué elegir trabajar con <span className="text-pink-500">Talentea?</span>
