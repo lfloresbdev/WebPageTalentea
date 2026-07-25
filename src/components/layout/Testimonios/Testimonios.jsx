@@ -7,7 +7,7 @@ function Testimonios() {
   const { showAll, toggleShowAll, testimonios } = UsarListaTestimonios();
 
   return (
-    <main id="testimonios" className="cuerpo-testimonio px-8 mx-auto min-h-[100dvh] lg:min-h-0 lg:h-[calc(100vh-116px)] flex flex-col justify-start lg:pt-8 scroll-mt-30 snap-start">
+    <main id="testimonios" className="cuerpo-testimonio px-8 mx-auto min-h-[100dvh] lg:min-h-[calc(100vh-116px)] flex flex-col justify-start lg:pt-8 scroll-mt-30 snap-start">
       <div className="cabecera-de-testimonios pl-4 pr-4 lg:pr-0">
         <h2 className="text-2xl md:text-3xl font-bold mb-8 text-sky-700 w-full"><a className="underline decoration-pink-500 decoration-3 underline-offset-15">Lo q</a>ue dicen nuestros <span className="text-pink-500">talentos</span></h2>
       </div>
