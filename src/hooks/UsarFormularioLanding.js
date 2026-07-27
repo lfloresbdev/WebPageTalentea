@@ -1,6 +1,8 @@
 import { useState, useEffect } from "react";
 
-const URL = import.meta.env.VITE_GOOGLE_SHEETS_URL;
+const GOOGLE_SHEETS_URL = import.meta.env.VITE_GOOGLE_SHEETS_URL;
+const CLOUDINARY_CLOUD_NAME = import.meta.env.VITE_CLOUDINARY_CLOUD_NAME;
+const CLOUDINARY_UPLOAD_PRESET = import.meta.env.VITE_CLOUDINARY_UPLOAD_PRESET;
 const MAX_FILE_SIZE = 5 * 1024 * 1024;
 const TIPOS_PERMITIDOS = [
   "application/pdf",
@@ -16,6 +18,7 @@ export function UsarFormularioLanding() {
   const [areaInteres, setAreaInteres] = useState("");
   const [cv, setCv] = useState(null);
   const [loading, setLoading] = useState(false);
+  const [subiendoCv, setSubiendoCv] = useState(false);
   const [error, setError] = useState(null);
   const [exito, setExito] = useState(false);
 
@@ -50,11 +53,7 @@ export function UsarFormularioLanding() {
       return;
     }
 
-    const reader = new FileReader();
-    reader.onload = () => {
-      setCv({ base64: reader.result, nombre: file.name });
-    };
-    reader.readAsDataURL(file);
+    setCv({ archivo: file, nombre: file.name });
   };
 
   const quitarCv = () => setCv(null);
@@ -92,6 +91,26 @@ export function UsarFormularioLanding() {
     setStep((s) => Math.max(s - 1, 1));
   };
 
+  const subirCvCloudinary = async (file) => {
+    setSubiendoCv(true);
+    const formData = new FormData();
+    formData.append("file", file);
+    formData.append("upload_preset", CLOUDINARY_UPLOAD_PRESET);
+
+    const res = await fetch(
+      `https://api.cloudinary.com/v1_1/${CLOUDINARY_CLOUD_NAME}/upload`,
+      { method: "POST", body: formData }
+    );
+
+    if (!res.ok) {
+      const err = await res.json().catch(() => ({}));
+      throw new Error(err.error?.message || "Error al subir el CV");
+    }
+
+    const data = await res.json();
+    return { url: data.secure_url, nombre: file.name };
+  };
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (!validarPaso(step)) return;
@@ -100,13 +119,22 @@ export function UsarFormularioLanding() {
     setError(null);
 
     try {
-      const payload = { nombre, email, telefono, areaInteres };
+      let cvUrl = null;
+      let cvNombre = null;
+
       if (cv) {
-        payload.cv = cv.base64;
-        payload.cvNombre = cv.nombre;
+        const resultado = await subirCvCloudinary(cv.archivo);
+        cvUrl = resultado.url;
+        cvNombre = resultado.nombre;
       }
 
-      await fetch(URL, {
+      const payload = { nombre, email, telefono, areaInteres };
+      if (cvUrl) {
+        payload.cvUrl = cvUrl;
+        payload.cvNombre = cvNombre;
+      }
+
+      await fetch(GOOGLE_SHEETS_URL, {
         method: "POST",
         mode: "no-cors",
         body: JSON.stringify(payload),
@@ -114,10 +142,11 @@ export function UsarFormularioLanding() {
       });
 
       setExito(true);
-    } catch {
-      setError("Ocurrió un error al enviar. Intenta de nuevo.");
+    } catch (err) {
+      setError(err.message || "Ocurrió un error al enviar. Intenta de nuevo.");
     } finally {
       setLoading(false);
+      setSubiendoCv(false);
     }
   };
 
@@ -129,7 +158,7 @@ export function UsarFormularioLanding() {
     areaInteres, setAreaInteres,
     cv,
     manejarArchivo, quitarCv,
-    loading, error, setError, exito,
+    loading, subiendoCv, error, setError, exito,
     handleSubmit, reiniciar,
     siguientePaso, pasoAnterior,
   };

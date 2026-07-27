@@ -124,7 +124,7 @@ function Landing() {
     areaInteres, setAreaInteres,
     cv,
     manejarArchivo, quitarCv,
-    loading, error, exito,
+    loading, subiendoCv, error, exito,
     handleSubmit, reiniciar,
     siguientePaso, pasoAnterior,
   } = UsarFormularioLanding()
@@ -285,7 +285,7 @@ function Landing() {
                     disabled={loading}
                     className="bg-sky-700 text-white py-2 px-10 rounded-2xl border-2 border-sky-700 hover:bg-white hover:text-sky-700 transition-all duration-300 ease-in-out disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
                   >
-                    {loading ? "Enviando..." : "Enviar"}
+                    {loading ? (subiendoCv ? "Subiendo CV..." : "Enviando...") : "Enviar"}
                   </button>
                 )}
               </div>
