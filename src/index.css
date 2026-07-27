@@ -157,6 +157,49 @@
   }
 }
 
+.input-flotante {
+  position: relative;
+}
+
+.input-flotante .label-flotante,
+.input-flotante .label-flotante-textarea {
+  position: absolute;
+  left: 0.75rem;
+  color: #9ca3af;
+  font-size: 0.875rem;
+  transition: all 0.2s ease-out;
+  pointer-events: none;
+  background: white;
+  padding: 0 0.25rem;
+  z-index: 1;
+}
+
+.input-flotante .label-flotante {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.input-flotante .label-flotante-textarea {
+  top: 0.6rem;
+}
+
+.input-flotante .peer:focus ~ .label-flotante,
+.input-flotante .peer:not(:placeholder-shown) ~ .label-flotante,
+.input-flotante .peer:focus ~ .label-flotante-textarea,
+.input-flotante .peer:not(:placeholder-shown) ~ .label-flotante-textarea {
+  top: -0.6rem;
+  font-size: 0.75rem;
+}
+
+.input-flotante .peer:focus ~ .label-flotante,
+.input-flotante .peer:focus ~ .label-flotante-textarea {
+  color: #0369a1;
+}
+
+.input-flotante .peer:focus ~ .label-flotante {
+  transform: translateY(0);
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

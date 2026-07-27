@@ -28,37 +28,49 @@ function Landing() {
                             Regístrate Ahora
                         </h1>
                         <form className="formulario-landing flex flex-col gap-4" onSubmit={handleSubmit}>
-                            <input
-                                type="text"
-                                name="nombre"
-                                placeholder="Escribe tu nombre y apellidos"
-                                value={nombre}
-                                onChange={(e) => setNombre(e.target.value.replace(/[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/g, ''))}
-                                className="nombre-landing border-2 rounded-md border-gray-300 px-4 h-10 focus:border-sky-700 focus:ring-2 focus:ring-sky-700 focus:outline-none"
-                            />
-                            <input
-                                type="email"
-                                name="email"
-                                placeholder="Escribe tu correo electrónico"
-                                value={email}
-                                onChange={(e) => setEmail(e.target.value)}
-                                className="correo-landing border-2 rounded-md border-gray-300 px-4 h-10 focus:border-sky-700 focus:ring-2 focus:ring-sky-700 focus:outline-none"
-                            />
-                            <input
-                                type="text"
-                                name="telefono"
-                                placeholder="Escribe tu número de teléfono"
-                                value={telefono}
-                                onChange={(e) => setTelefono(e.target.value.replace(/\D/g, ''))}
-                                className="telefono-landing border-2 rounded-md border-gray-300 px-4 h-10 focus:border-sky-700 focus:ring-2 focus:ring-sky-700 focus:outline-none"
-                            />
-                            <textarea
-                                name="areaInteres"
-                                placeholder="Escribe tu área de interés"
-                                value={areaInteres}
-                                onChange={(e) => setAreaInteres(e.target.value.replace(/[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/g, ''))}
-                                className="area-landing border-2 rounded-md border-gray-300 px-4 pt-2 h-40 focus:border-sky-700 focus:ring-2 focus:ring-sky-700 focus:outline-none resize-none"
-                            />
+                            <div className="input-flotante">
+                                <input
+                                    type="text"
+                                    name="nombre"
+                                    placeholder="Escribe tu nombre y apellidos"
+                                    value={nombre}
+                                    onChange={(e) => setNombre(e.target.value.replace(/[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/g, ''))}
+                                    className="peer nombre-landing border-2 rounded-md border-gray-300 px-4 h-10 w-full focus:border-sky-700 focus:ring-2 focus:ring-sky-700 focus:outline-none placeholder:text-transparent"
+                                />
+                                <label className="label-flotante">Nombre y apellidos</label>
+                            </div>
+                            <div className="input-flotante">
+                                <input
+                                    type="email"
+                                    name="email"
+                                    placeholder="Escribe tu correo electrónico"
+                                    value={email}
+                                    onChange={(e) => setEmail(e.target.value)}
+                                    className="peer correo-landing border-2 rounded-md border-gray-300 px-4 h-10 w-full focus:border-sky-700 focus:ring-2 focus:ring-sky-700 focus:outline-none placeholder:text-transparent"
+                                />
+                                <label className="label-flotante">Correo electrónico</label>
+                            </div>
+                            <div className="input-flotante">
+                                <input
+                                    type="text"
+                                    name="telefono"
+                                    placeholder="Escribe tu número de teléfono"
+                                    value={telefono}
+                                    onChange={(e) => setTelefono(e.target.value.replace(/\D/g, ''))}
+                                    className="peer telefono-landing border-2 rounded-md border-gray-300 px-4 h-10 w-full focus:border-sky-700 focus:ring-2 focus:ring-sky-700 focus:outline-none placeholder:text-transparent"
+                                />
+                                <label className="label-flotante">Teléfono</label>
+                            </div>
+                            <div className="input-flotante">
+                                <textarea
+                                    name="areaInteres"
+                                    placeholder="Escribe tu área de interés"
+                                    value={areaInteres}
+                                    onChange={(e) => setAreaInteres(e.target.value.replace(/[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/g, ''))}
+                                    className="peer area-landing border-2 rounded-md border-gray-300 px-4 pt-7 h-40 w-full focus:border-sky-700 focus:ring-2 focus:ring-sky-700 focus:outline-none resize-none placeholder:text-transparent"
+                                />
+                                <label className="label-flotante-textarea">Área de interés</label>
+                            </div>
                             {error && (
                                 <p className="text-red-600 text-sm text-center">{error}</p>
                             )}
