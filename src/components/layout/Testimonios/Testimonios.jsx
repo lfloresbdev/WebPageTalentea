@@ -1,10 +1,80 @@
-import { IoIosArrowDropright, IoIosArrowDown } from "react-icons/io";
-import { FaUser } from "react-icons/fa";
-import { UsarListaTestimonios } from "../../../hooks/UsarListaTestimonios";
+import { useState, useCallback } from "react";
+import { IoIosArrowBack, IoIosArrowForward, IoIosArrowDropright } from "react-icons/io";
+import testimonios from "../../../config/testimonios";
 import iconoTalentea from '../../../assets/images/IconoTransparenteTalentea.pe.png'
 
+const CARDS_PER_PAGE = 4;
+
 function Testimonios() {
-  const { showAll, toggleShowAll, testimonios } = UsarListaTestimonios();
+  const [currentPage, setCurrentPage] = useState(0);
+  const [transitioning, setTransitioning] = useState(false);
+  const [prevPageIdx, setPrevPageIdx] = useState(0);
+
+  const pages = [];
+  for (let i = 0; i < testimonios.length; i += CARDS_PER_PAGE) {
+    pages.push(testimonios.slice(i, i + CARDS_PER_PAGE));
+  }
+  const totalPages = pages.length;
+
+  const prevPage = useCallback(() => {
+    if (transitioning) return;
+    setPrevPageIdx(currentPage);
+    setTransitioning(true);
+    setCurrentPage((p) => Math.max(0, p - 1));
+  }, [transitioning, currentPage]);
+
+  const nextPage = useCallback(() => {
+    if (transitioning) return;
+    setPrevPageIdx(currentPage);
+    setTransitioning(true);
+    setCurrentPage((p) => Math.min(totalPages - 1, p + 1));
+  }, [transitioning, currentPage, totalPages]);
+
+  const goToPage = useCallback((page) => {
+    if (transitioning || page === currentPage) return;
+    setPrevPageIdx(currentPage);
+    setTransitioning(true);
+    setCurrentPage(page);
+  }, [transitioning, currentPage]);
+
+  const getInitials = (name) => {
+    return name.split(" ").map((n) => n[0]).join("").slice(0, 2);
+  };
+
+  const renderedPages = pages.map((page, pageIdx) => {
+    const isVisible = pageIdx === currentPage || (transitioning && pageIdx === prevPageIdx);
+    return (
+      <div
+        key={pageIdx}
+        className="min-w-full flex-shrink-0 flex justify-center"
+        style={{
+          visibility: isVisible ? 'visible' : 'hidden',
+          pointerEvents: isVisible ? 'auto' : 'none',
+        }}
+      >
+        <div className="flex gap-2.5">
+          {page.map((t) => (
+            <div
+              key={t.id}
+              className="group w-36 hover:w-[36rem] h-[27rem] flex-shrink-0 relative cursor-pointer bg-gradient-to-br from-sky-400 to-sky-700 rounded-xl overflow-hidden transition-all duration-300 ease-in-out"
+            >
+              <div className="absolute inset-0 flex items-center justify-center opacity-100 group-hover:opacity-0 transition-opacity duration-200">
+                <span className="text-2xl font-bold text-white/80 select-none">
+                  {getInitials(t.nombre)}
+                </span>
+              </div>
+
+              <div className="absolute inset-0 flex flex-col items-center justify-center px-4 opacity-0 group-hover:opacity-100 transition-opacity duration-200 delay-100">
+                <p className="text-white font-bold text-sm text-center">{t.nombre}</p>
+                <p className="text-pink-300 text-xs text-center mt-0.5">{t.area}</p>
+                <p className="text-white/90 text-xs italic text-center mt-2 leading-relaxed line-clamp-4">&ldquo;{t.testimonio}&rdquo;</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  });
 
   return (
     <main id="testimonios" className="cuerpo-testimonio px-4 sm:px-8 mx-auto lg:min-h-[calc(100vh-116px)] mb-5 flex flex-col justify-start sm:pt-0 lg:pt-8 scroll-mt-30 snap-start">
@@ -12,50 +82,54 @@ function Testimonios() {
         <h2 className="text-xl md:text-3xl font-bold mb-8 text-sky-700 w-full"><a className="underline decoration-pink-500 decoration-3 underline-offset-15">Lo q</a>ue dicen nuestros <span className="text-pink-500">talentos</span></h2>
       </div>
 
-      <div className="testimonios pt-4 sm:pt-10 mx-auto px-4 flex flex-wrap gap-9 items-center justify-center">
-        {testimonios.slice(0, 2).map((t, i) => (
-          <div
-            key={t.id}
-            className={`w-full max-w-lg lg:w-128.5 lg:h-50.25 flex flex-col sm:flex-row gap-3 animate-fade-in [--animate-delay:${i * 200}ms]`}
+      <div className="relative mx-auto w-full max-w-4xl px-6 sm:px-10 lg:px-16">
+        {currentPage > 0 && (
+          <button
+            onClick={prevPage}
+            className="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 hover:bg-sky-700 text-sky-700 hover:text-white rounded-full size-10 flex items-center justify-center shadow-md transition-colors"
+            aria-label="Anterior"
           >
-            <div className="foto-testimonio flex justify-center sm:justify-start">
-              <FaUser className="size-16 sm:size-30 text-sky-700" />
-            </div>
-            <div className="contenido-testimonio">
-              <p className="text-neutral-600 text-left sm:text-justify">“{t.testimonio}”</p>
-              <p className="text-sky-700 font-bold">{t.nombre}</p>
-              <p className="text-neutral-600">{t.area}</p>
-            </div>
+            <IoIosArrowBack className="size-5" />
+          </button>
+        )}
+
+        <div>
+          <div
+            className="flex transition-transform duration-500 ease-in-out"
+            style={{ transform: `translateX(-${currentPage * 100}%)` }}
+            onTransitionEnd={() => setTransitioning(false)}
+          >
+            {renderedPages}
           </div>
-        ))}
+        </div>
 
-        {showAll &&
-          testimonios.slice(2).map((t, i) => (
-            <div
-              key={t.id}
-              className={`w-full max-w-lg lg:w-128.5 lg:h-50.25 flex flex-col sm:flex-row gap-3 animate-fade-in [--animate-delay:${i * 200}ms]`}
-            >
-              <div className="foto-testimonio flex justify-center sm:justify-start">
-                <FaUser className="size-16 sm:size-30 text-sky-700" />
-              </div>
-              <div className="contenido-testimonio">
-                <p className="text-neutral-600 text-left sm:text-justify">“{t.testimonio}”</p>
-                <p className="text-sky-700 font-bold">{t.nombre}</p>
-                <p className="text-neutral-600">{t.area}</p>
-              </div>
-            </div>
-          ))}
-
-        <button
-          onClick={toggleShowAll}
-          className="w-full text-sky-700 mt-2 sm:mt-4 lg:-mt-35 font-bold cursor-pointer hover:text-pink-500 transition-colors flex items-center justify-center gap-2"
-        >
-          {showAll ? "Ver menos testimonios" : "Ver más testimonios"}
-          <IoIosArrowDown className={`size-6 transition-transform duration-300 ${showAll ? "rotate-180" : ""}`} />
-        </button>
+        {currentPage < totalPages - 1 && (
+          <button
+            onClick={nextPage}
+            className="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 hover:bg-sky-700 text-sky-700 hover:text-white rounded-full size-10 flex items-center justify-center shadow-md transition-colors"
+            aria-label="Siguiente"
+          >
+            <IoIosArrowForward className="size-5" />
+          </button>
+        )}
       </div>
 
-      <div className="footer-testimonios mx-auto px-4 flex flex-col items-center sm:flex-row relative justify-center gap-4 sm:gap-10 mt-8 sm:mt-0">
+      <div className="flex gap-2 justify-center mt-6">
+        {Array.from({ length: totalPages }).map((_, i) => (
+          <button
+            key={i}
+            onClick={() => goToPage(i)}
+            className={`size-2.5 rounded-full transition-all ${
+              i === currentPage
+                ? "bg-sky-700 scale-125"
+                : "bg-gray-300 hover:bg-gray-400"
+            }`}
+            aria-label={`Ir a página ${i + 1}`}
+          />
+        ))}
+      </div>
+
+      <div className="footer-testimonios mx-auto px-4 flex flex-col items-center sm:flex-row relative justify-center gap-4 sm:gap-10 mt-8 sm:mt-10">
         <div className="bg-sky-700 w-full max-w-2xl lg:w-176.5 lg:h-59 rounded-lg p-6 relative">
           <div className="sm:hidden absolute top-4 right-1 size-16 z-10">
             <img src={iconoTalentea} alt="Icono Talentea" className="w-full h-full object-contain" />
