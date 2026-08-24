@@ -1,6 +1,6 @@
 import { IoIosArrowDropright } from "react-icons/io";
 import estrella from '../../../assets/images/IconoEstrellaTransparente.png'
-import imagenInicio from '../../../assets/images/ImagenDeInicio.png'
+import imagenInicio from '../../../assets/images/ImagenDeInicio2.png'
 
 function Inicio() {
   return (
@@ -9,7 +9,7 @@ function Inicio() {
       <div className="contenido-izquierdo mt-5 lg:mt-0">
 
         <div className="titulo-inicio relative animate-fade-in">
-          <h2 className="text-4xl lg:text-6xl mb-8 text-sky-700 w-full lg:w-150 font-display">CONECTAMOS <span className="text-pink-500">TALENTO</span> CON OPORTUNIDADES</h2>
+          <h2 className="text-4xl lg:text-6xl mb-8 text-sky-700 w-full lg:w-150 font-display">CONECTAMOS <span className="text-pink-500">TALENTO CON</span> OPORTUNIDADES</h2>
           <img src={estrella} alt="Estrella" className="absolute -top-2 right-5 lg:right-27 size-16 lg:size-20 animate-[spin_8s_linear_infinite]"/>
         </div>
 
@@ -37,7 +37,11 @@ function Inicio() {
       </div>
 
       <div className="contenido-derecho w-full lg:w-1/2 max-w-md lg:max-w-none relative self-end lg:self-end -mr-5 lg:mr-0 z-10 -mt-30 lg:mt-0">
-        <img src={imagenInicio} alt="Imagen de inicio" className="w-full h-auto max-w-full"/>
+        <div className="relative w-[75%] lg:w-[58%] mx-auto lg:ml-auto lg:mr-0">
+          <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[125%] aspect-square bg-pink-500 rounded-full"></div>
+          <div className="absolute top-[10%] right-[-12%] w-[42%] aspect-square bg-pink-500 rounded-full"></div>
+          <img src={imagenInicio} alt="Imagen de inicio" className="relative z-10 w-full h-auto"/>
+        </div>
       </div>
 
     </main>

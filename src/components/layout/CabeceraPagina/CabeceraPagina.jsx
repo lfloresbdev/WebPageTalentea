@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useNavigationIndicator } from '../../../hooks/UsarIndicadorNavegacion';
 import { navItems } from '../../../config/navegacion';
-import logoBlanco from '../../../assets/images/PerfilBlancoTransparenteTalentea.pe.png'
+import logoBlanco from '../../../assets/images/PerfilTransparenteTalenteaBlanco.png'
 import { IoMenu, IoClose } from "react-icons/io5";
 
 function CabeceraPagina() {
@@ -16,13 +16,13 @@ function CabeceraPagina() {
   };
 
   return (
-    <header className="sticky top-0 z-50 bg-white shadow-sm py-4 px-4 flex items-center gap-4 lg:gap-10 justify-between">
+    <header className="sticky top-0 z-50 bg-sky-700 py-4 px-4 flex items-center gap-4 lg:gap-10 justify-between">
       <div className="logo w-36 lg:w-50">
         <img src={logoBlanco} alt="Logo de Talentea" className="max-w-full h-auto"/>
       </div>
 
       <button
-        className="lg:hidden text-sky-700 p-2"
+        className="lg:hidden text-white p-2"
         onClick={() => setMenuOpen(!menuOpen)}
         aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}
       >
@@ -39,13 +39,13 @@ function CabeceraPagina() {
                 onClick={() => updateIndicator(index)}
                 className="cursor-pointer"
               >
-                <a href={item.href} className="text-sky-700 font-bold whitespace-nowrap">
+                <a href={item.href} className="text-white font-bold whitespace-nowrap">
                   {item.label}
                 </a>
               </li>
             ))}
             <span
-              className="absolute bottom-0 h-1 bg-sky-700 transition-all duration-300 ease-in-out rounded-full"
+              className="absolute bottom-0 h-1 bg-white transition-all duration-300 ease-in-out rounded-full"
               style={{ width: indicatorStyle.width, left: indicatorStyle.left }}
             />
           </ul>
@@ -56,13 +56,13 @@ function CabeceraPagina() {
       </div>
 
       {menuOpen && (
-        <div className="lg:hidden absolute top-full left-0 w-full bg-white shadow-md py-4 px-4 flex flex-col gap-4 border-t border-gray-100">
+        <div className="lg:hidden absolute top-full left-0 w-full bg-sky-700 shadow-md py-4 px-4 flex flex-col gap-4 border-t border-sky-600">
           {navItems.map((item, index) => (
             <a
               key={index}
               href={item.href}
               onClick={() => handleNavClick(index)}
-              className="text-sky-700 font-bold text-lg py-2 hover:text-pink-500 transition-colors"
+              className="text-white font-bold text-lg py-2 hover:text-pink-300 transition-colors"
             >
               {item.label}
             </a>
