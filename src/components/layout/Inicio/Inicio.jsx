@@ -22,12 +22,12 @@ function Inicio() {
 
         <div className="botones-inicio flex flex-col sm:flex-row gap-4 mt-10 items-start animate-slide-up [--animate-delay:400ms]">
           
-          <a href="#vacantes" className="justify-center group px-4 rounded font-bold bg-pink-500 border-2 border-pink-500 text-white hover:bg-pink-600 hover:text-white hover:border-pink-600 flex items-center">
+          <a href="#vacantes" className="justify-center group px-4 rounded font-bold bg-pink-500 border-2 border-pink-500 text-white hover:bg-pink-600 hover:text-white hover:border-pink-600 active:scale-95 transition-all flex items-center">
             Ver Vacantes
             <IoIosArrowDropright className="pl-3 size-12 text-white group-hover:text-white"/>
           </a>
 
-          <a href="#landing" className="justify-center group px-4 rounded font-bold bg-white border-2 border-sky-700 text-sky-700 hover:bg-sky-700 hover:text-white flex items-center">
+          <a href="#landing" className="justify-center group px-4 rounded font-bold bg-white border-2 border-sky-700 text-sky-700 hover:bg-sky-700 hover:text-white active:scale-95 transition-all flex items-center">
             Postula Ahora
             <IoIosArrowDropright className="pl-3 size-12 text-sky-700 group-hover:text-white"/>
           </a>

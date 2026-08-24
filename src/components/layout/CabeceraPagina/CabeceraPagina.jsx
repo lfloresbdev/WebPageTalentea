@@ -51,7 +51,7 @@ function CabeceraPagina() {
           </ul>
         </div>
         <div className="boton-postula">
-          <a href="#landing" className="bg-pink-500 text-white font-bold py-2.5 px-6 rounded-3xl hover:bg-pink-600 animate-cta-pulse whitespace-nowrap">POSTULA AHORA</a>
+          <a href="#landing" className="bg-pink-500 text-white font-bold py-2.5 px-6 rounded-3xl hover:bg-pink-600 active:scale-95 transition-all animate-cta-pulse whitespace-nowrap">POSTULA AHORA</a>
         </div>
       </div>
 
@@ -70,7 +70,7 @@ function CabeceraPagina() {
           <a
             href="#landing"
             onClick={() => setMenuOpen(false)}
-            className="bg-pink-500 text-white font-bold py-3 px-6 rounded-3xl text-center hover:bg-pink-600 transition-colors"
+            className="bg-pink-500 text-white font-bold py-3 px-6 rounded-3xl text-center hover:bg-pink-600 active:scale-95 transition-all"
           >
             POSTULA AHORA
           </a>

@@ -1,4 +1,5 @@
 import { Fragment, useEffect } from "react";
+import { IoIosRefresh } from "react-icons/io";
 import confetti from "canvas-confetti";
 import { UsarFormularioLanding } from "../../../hooks/UsarFormularioLanding"
 import areas from "../../../config/areasInteres"
@@ -283,8 +284,9 @@ function Landing() {
                     type="button"
                     onClick={handleSubmit}
                     disabled={loading}
-                    className="bg-sky-700 text-white py-2 px-10 rounded-2xl border-2 border-sky-700 hover:bg-white hover:text-sky-700 transition-all duration-300 ease-in-out disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+                    className="bg-sky-700 text-white py-2 px-10 rounded-2xl border-2 border-sky-700 hover:bg-white hover:text-sky-700 transition-all duration-300 ease-in-out disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer flex items-center gap-2"
                   >
+                    {loading && <IoIosRefresh className="size-5 animate-[spin_1s_linear_infinite]" />}
                     {loading ? (subiendoCv ? "Subiendo CV..." : "Enviando...") : "Enviar"}
                   </button>
                 )}

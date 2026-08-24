@@ -4,6 +4,11 @@ import testimonios from "../../../config/testimonios";
 import iconoTalentea from '../../../assets/images/IconoTransparenteTalentea.pe.png'
 
 const CARDS_PER_PAGE = 4;
+const BASE_WIDTH = 9; // rem, coincide con w-36
+const GAP = 0.625; // rem, coincide con gap-2.5
+
+const expandedWidth = (pageLength) =>
+  `calc(100% - ${(pageLength - 1) * BASE_WIDTH}rem - ${(pageLength - 1) * GAP}rem)`;
 
 function Testimonios() {
   const [currentPage, setCurrentPage] = useState(0);
@@ -52,22 +57,25 @@ function Testimonios() {
           pointerEvents: isVisible ? 'auto' : 'none',
         }}
       >
-        <div className="flex gap-2.5">
+        <div className="flex gap-2.5 overflow-hidden w-full justify-center">
           {page.map((t) => (
             <div
               key={t.id}
-              className="group w-36 hover:w-[36rem] h-[27rem] flex-shrink-0 relative cursor-pointer bg-gradient-to-br from-sky-400 to-sky-700 rounded-xl overflow-hidden transition-all duration-300 ease-in-out"
+              className="group h-[27rem] w-36 flex-shrink-0 hover:w-[var(--expanded-w)] hover:max-w-[36rem] relative cursor-pointer transition-[width] duration-300 ease-in-out"
+              style={{ "--expanded-w": expandedWidth(page.length) }}
             >
-              <div className="absolute inset-0 flex items-center justify-center opacity-100 group-hover:opacity-0 transition-opacity duration-200">
-                <span className="text-2xl font-bold text-white/80 select-none">
-                  {getInitials(t.nombre)}
-                </span>
-              </div>
+              <div className="absolute inset-0 rounded-xl overflow-hidden bg-gradient-to-br from-sky-400 to-sky-700">
+                <div className="absolute inset-0 flex items-center justify-center opacity-100 group-hover:opacity-0 transition-opacity duration-200">
+                  <span className="text-2xl font-bold text-white/80 select-none">
+                    {getInitials(t.nombre)}
+                  </span>
+                </div>
 
-              <div className="absolute inset-0 flex flex-col items-center justify-center px-4 opacity-0 group-hover:opacity-100 transition-opacity duration-200 delay-100">
-                <p className="text-white font-bold text-sm text-center">{t.nombre}</p>
-                <p className="text-pink-300 text-xs text-center mt-0.5">{t.area}</p>
-                <p className="text-white/90 text-xs italic text-center mt-2 leading-relaxed line-clamp-4">&ldquo;{t.testimonio}&rdquo;</p>
+                <div className="absolute inset-0 flex flex-col items-center justify-center px-4 opacity-0 group-hover:opacity-100 transition-opacity duration-200 delay-100">
+                  <p className="text-white font-bold text-sm text-center">{t.nombre}</p>
+                  <p className="text-pink-300 text-xs text-center mt-0.5">{t.area}</p>
+                  <p className="text-white/90 text-xs italic text-center mt-2 leading-relaxed line-clamp-4">&ldquo;{t.testimonio}&rdquo;</p>
+                </div>
               </div>
             </div>
           ))}

@@ -55,7 +55,7 @@ function Nosotros() {
 
             <div className="boton-nosotros">
 
-                <a href="#testimonios" className="w-full sm:w-52 group px-4 rounded font-bold bg-pink-500 border-2 border-pink-500 text-white hover:bg-pink-600 hover:text-white flex items-center justify-center">
+                <a href="#testimonios" className="w-full sm:w-52 group px-4 rounded font-bold bg-pink-500 border-2 border-pink-500 text-white hover:bg-pink-600 hover:text-white active:scale-95 transition-all flex items-center justify-center">
                     Conocenos más
                     <IoIosArrowDropright className="pl-3 size-12 text-white group-hover:text-white"/>
                 </a>
