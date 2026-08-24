@@ -8,7 +8,7 @@ import logoFooter from '../../../assets/images/TalenteaFooter.png'
 
 function PieDePagina() {
     return (
-        <footer className="pie-pagina bg-sky-700 px-4 py-4 mx-auto snap-start">
+        <footer className="pie-pagina bg-sky-700 px-4 py-4 mx-auto">
             <div className="flex flex-col sm:flex-row gap-0 sm:gap-4 sm:gap-16 lg:gap-103.5 items-center justify-center sm:justify-end mb-4">
                 <div className="logo-redes flex flex-col items-center self-center sm:self-auto -mr-1.5">
                     <img src={logoFooter} className="text-2xl font-bold text-white w-40 sm:w-60 h-auto max-w-full"/>

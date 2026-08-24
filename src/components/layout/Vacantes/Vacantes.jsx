@@ -7,7 +7,7 @@ import { LiaUserAstronautSolid } from "react-icons/lia";
 
 function Vacantes() {
   return (
-    <main id="vacantes" className="cuerpo-vacantes px-4 sm:px-8 pt-8 pb-8 sm:pb-12 lg:min-h-[calc(100vh-116px)] mb-5 mx-auto flex flex-col justify-start lg:pt-0 scroll-mt-38 snap-start">
+    <main id="vacantes" className="cuerpo-vacantes px-4 sm:px-8 pt-8 pb-8 sm:pb-12 lg:min-h-[calc(100vh-116px)] mb-5 mx-auto flex flex-col justify-start lg:pt-0 scroll-mt-38">
 
       <div className="encabezado-vacantes flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 sm:mb-11 gap-4 sm:gap-0 px-0 sm:px-8">
         

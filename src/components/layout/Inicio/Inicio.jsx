@@ -4,7 +4,7 @@ import imagenInicio from '../../../assets/images/ImagenDeInicio.png'
 
 function Inicio() {
   return (
-    <main id="inicio" className="cuerpo-inicio w-full lg:min-h-[calc(100vh-116px)] mb-5 px-5 lg:pl-8 lg:pr-0 flex flex-col lg:flex-row items-center lg:items-start justify-center lg:justify-between gap-10 lg:pt-8 scroll-mt-50 snap-start">
+    <main id="inicio" className="cuerpo-inicio w-full lg:min-h-[calc(100vh-116px)] mb-5 px-5 lg:pl-8 lg:pr-0 flex flex-col lg:flex-row items-center lg:items-start justify-center lg:justify-between gap-10 lg:pt-8 scroll-mt-50">
       
       <div className="contenido-izquierdo mt-5 lg:mt-0">
 
