@@ -16,8 +16,8 @@ function CabeceraPagina() {
   };
 
   return (
-    <header className="sticky top-0 z-50 bg-sky-700 py-4 px-4 flex items-center gap-4 lg:gap-10 justify-between">
-      <div className="logo w-36 lg:w-50">
+    <header className="sticky top-0 z-50 bg-sky-700 py-4 px-4 h-20 flex items-center gap-4 lg:gap-10 justify-between">
+      <div className="logo w-36 lg:w-50 lg:ml-45">
         <img src={logoBlanco} alt="Logo de Talentea" className="max-w-full h-auto"/>
       </div>
 
@@ -29,9 +29,9 @@ function CabeceraPagina() {
         {menuOpen ? <IoClose size={32}/> : <IoMenu size={32}/>}
       </button>
 
-      <div className="hidden lg:flex gap-5 lg:gap-10 items-center text-center">
+      <div className="hidden lg:flex gap-5 lg:gap-5 items-center text-center lg:mr-45">
         <div className="navegacion">
-          <ul ref={ulRef} className="flex gap-5 lg:gap-10 relative py-3">
+          <ul ref={ulRef} className="flex gap-5 lg:gap-5 relative py-3">
             {navItems.map((item, index) => (
               <li
                 key={index}
