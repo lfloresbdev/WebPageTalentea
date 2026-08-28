@@ -7,9 +7,9 @@ import { LiaUserAstronautSolid } from "react-icons/lia";
 
 function Vacantes() {
   return (
-    <main id="vacantes" className="cuerpo-vacantes px-4 sm:px-8 pt-8 pb-8 sm:pb-12 lg:min-h-[780px] mb-5 mx-auto flex flex-col justify-start lg:pt-0 scroll-mt-38">
+    <main id="vacantes" className="cuerpo-vacantes px-4 sm:px-8 pt-8 xl:px-24 lg:min-h-[680px] mx-auto flex flex-col justify-start lg:pt-0 scroll-mt-38">
 
-      <div className="encabezado-vacantes flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 sm:mb-11 gap-4 sm:gap-0 px-0 sm:px-8">
+      <div className="encabezado-vacantes flex flex-col sm:flex-row justify-start items-start sm:items-center mb-4 sm:mb-11 ml-[clamp(2rem,14.323vw,17.1875rem)] gap-0 sm:gap-[clamp(8rem,25.417vw,30.5rem)] px-0 sm:px-8">
         
         <h2 className="text-2xl md:text-3xl font-bold text-sky-700"><a className="underline decoration-pink-500 decoration-3 underline-offset-10">Exp</a>lora nuestras áreas</h2>
         
@@ -19,7 +19,7 @@ function Vacantes() {
         
       </div>
 
-      <div className="cards-vacantes grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-10 sm:pt-5">
+      <div className="cards-vacantes grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-[clamp(1.5rem,2.083vw,2.5rem)] sm:pt-5 max-w-[1111px] translate-x-[305px]">
 
         <Card className="group bg-gray-50/35 text-white p-4 rounded-lg shadow-md w-full h-full sm:max-w-sm mx-auto text-center items-center transition-all duration-300 hover:-translate-y-2 hover:shadow-xl active:scale-[0.98]">
           <IoMdMegaphone className="size-35 text-sky-700 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6"/>

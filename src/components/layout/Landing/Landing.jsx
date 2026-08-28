@@ -133,7 +133,7 @@ function Landing() {
   const inputClass = "peer border-2 rounded-md border-gray-300 px-4 h-10 w-full focus:border-sky-700 focus:ring-2 focus:ring-sky-700 focus:outline-none placeholder:text-transparent"
 
   return (
-    <div id="landing" className="cuerpo-landing md:min-h-[780px] mb-5 scroll-mt-34 flex flex-c  ol justify-start lg:pt-8 pb-11">
+    <div id="landing" className="cuerpo-landing md:min-h-[620px] mt-25 scroll-mt-50 flex flex-col justify-start xl:px-24">
       <div className="bg-gray-50/35 inset-shadow-sm shadow-xl rounded-xl p-12 max-w-lg mx-auto">
         {exito ? (
           <SuccessView reiniciar={reiniciar} />

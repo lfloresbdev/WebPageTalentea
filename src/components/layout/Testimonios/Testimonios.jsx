@@ -85,12 +85,12 @@ function Testimonios() {
   });
 
   return (
-    <main id="testimonios" className="cuerpo-testimonio px-4 sm:px-8 mx-auto lg:min-h-[780px] mb-5 flex flex-col justify-start sm:pt-0 lg:pt-8 scroll-mt-30">
-      <div className="cabecera-de-testimonios pl-0 sm:pl-4 pr-4 lg:pr-0">
-        <h2 className="text-xl md:text-3xl font-bold mb-8 text-sky-700 w-full"><a className="underline decoration-pink-500 decoration-3 underline-offset-15">Lo q</a>ue dicen nuestros <span className="text-pink-500">talentos</span></h2>
+    <main id="testimonios" className="cuerpo-testimonio px-4 sm:px-8 lg:min-h-[780px] flex flex-col justify-start sm:pt-0 scroll-mt-35 xl:px-24">
+      <div className="cabecera-de-testimonios pl-0 sm:pl-4 pr-4 lg:pr-0 ml-25.5">
+        <h2 className="text-xl md:text-3xl font-bold mb-4 text-sky-700 w-full translate-x-[188px]"><a className="underline decoration-pink-500 decoration-3 underline-offset-15">Lo q</a>ue dicen nuestros <span className="text-pink-500">talentos</span></h2>
       </div>
 
-      <div className="relative mx-auto w-full max-w-4xl px-6 sm:px-10 lg:px-16">
+      <div className="relative mx-auto w-full max-w-[1110px] px-6 sm:px-10 lg:px-16">
         {currentPage > 0 && (
           <button
             onClick={prevPage}
@@ -122,7 +122,7 @@ function Testimonios() {
         )}
       </div>
 
-      <div className="flex gap-2 justify-center mt-6">
+      <div className="flex gap-2 justify-center mt-4">
         {Array.from({ length: totalPages }).map((_, i) => (
           <button
             key={i}
@@ -137,7 +137,7 @@ function Testimonios() {
         ))}
       </div>
 
-      <div className="footer-testimonios mx-auto px-4 flex flex-col items-center sm:flex-row relative justify-center gap-4 sm:gap-10 mt-8 sm:mt-10">
+      <div className="footer-testimonios mx-auto px-4 flex flex-col items-center sm:flex-row relative justify-center gap-4 sm:gap-10 mt-8 sm:mt-8">
         <div className="bg-sky-700 w-full max-w-2xl lg:w-176.5 lg:h-59 rounded-lg p-6 relative">
           <div className="sm:hidden absolute top-4 right-1 size-16 z-10">
             <img src={iconoTalentea} alt="Icono Talentea" className="w-full h-full object-contain" />
