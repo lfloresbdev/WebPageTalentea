@@ -43,7 +43,7 @@ function Inicio() {
         </div>
       </div>
 
-      <div className="w-full lg:w-[400px] relative flex items-center justify-center min-h-[450px] lg:min-h-[600px]">
+      <div className="w-full lg:w-[25rem] relative flex items-center justify-center min-h-[450px] lg:min-h-[600px]">
         <div className="absolute bg-pink-500 rounded-full w-[clamp(15rem,23.438vw,28.125rem)] aspect-square left-[5.5%] bottom-[10%]"></div>
         <div className="absolute bg-pink-500 rounded-full w-[clamp(6rem,5.859vw,7.03125rem)] aspect-square top-[15%] left-[85%]"></div>
         <img

@@ -19,7 +19,7 @@ function Vacantes() {
         
       </div>
 
-      <div className="cards-vacantes grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-[clamp(1.5rem,2.083vw,2.5rem)] sm:pt-5 max-w-[1111px] translate-x-[clamp(0rem,23.828vw,19.0625rem)] min-[2000px]:max-[2300px]:translate-x-[819px]">
+      <div className="cards-vacantes grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-[clamp(1.5rem,2.083vw,2.5rem)] sm:pt-5 max-w-[69.4375rem] translate-x-[clamp(0rem,23.828vw,19.0625rem)] min-[2000px]:max-[2300px]:translate-x-[819px]">
 
         <Card className="group bg-gray-50/35 text-white p-4 rounded-lg shadow-md w-full h-full sm:max-w-sm mx-auto text-center items-center transition-all duration-300 hover:-translate-y-2 hover:shadow-xl active:scale-[0.98]">
           <IoMdMegaphone className="size-35 text-sky-700 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6"/>

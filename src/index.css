@@ -184,6 +184,12 @@
   }
 }
 
+@media (min-width: 1920px) {
+  html {
+    font-size: clamp(16px, 0.8333vw, 18.04px);
+  }
+}
+
 .input-flotante {
   position: relative;
 }

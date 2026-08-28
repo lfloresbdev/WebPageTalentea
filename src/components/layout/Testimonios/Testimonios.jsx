@@ -90,7 +90,7 @@ function Testimonios() {
         <h2 className="text-xl md:text-3xl font-bold mb-4 text-sky-700 w-full translate-x-[clamp(0rem,14.688vw,11.75rem)] min-[2000px]:max-[2300px]:translate-x-[212px]"><a className="underline decoration-pink-500 decoration-3 underline-offset-15">Lo q</a>ue dicen nuestros <span className="text-pink-500">talentos</span></h2>
       </div>
 
-      <div className="relative mx-auto w-full max-w-[1110px] px-6 sm:px-10 lg:px-16">
+      <div className="relative mx-auto w-full max-w-[69.375rem] px-6 sm:px-10 lg:px-16">
         {currentPage > 0 && (
           <button
             onClick={prevPage}
