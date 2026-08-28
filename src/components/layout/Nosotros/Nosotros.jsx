@@ -62,7 +62,7 @@ function Nosotros() {
         </div>
 
         <div className="contenido-derecho w-full lg:w-[clamp(14rem,18.75vw,22.5rem)] flex flex-col relative lg:absolute lg:right-[clamp(8rem,20.365vw,24.4375rem)] lg:top-[clamp(4rem,6.354vw,7.625rem)] z-10">
-            <img src={imagenNosotros} alt="Imagen de nosotros" className="w-full h-auto max-w-full mt-auto"/>
+            <img src={imagenNosotros} alt="Imagen de nosotros" className="w-full h-auto max-w-full mt-auto min-[2000px]:max-[2300px]:-translate-x-[221px]"/>
         </div>
 
     </main>

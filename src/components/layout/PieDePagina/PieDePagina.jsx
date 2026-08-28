@@ -10,7 +10,7 @@ function PieDePagina() {
     return (
         <footer className="pie-pagina bg-sky-700 px-4 py-4 mx-auto">
             <div className="flex flex-col sm:flex-row gap-0 sm:gap-4 sm:gap-16 lg:gap-103.5 items-center justify-center sm:justify-end mb-4">
-                <div className="logo-redes flex flex-col items-center self-center sm:self-auto -mr-1.5 -translate-x-[192px]">
+                <div className="logo-redes flex flex-col items-center self-center sm:self-auto -mr-1.5 -translate-x-[clamp(0rem,15vw,12rem)] min-[2000px]:max-[2300px]:-translate-x-[524px]">
                     <img src={logoFooter} className="text-2xl font-bold text-white w-40 sm:w-60 h-auto max-w-full"/>
                     <ul className="flex gap-2 mb-5">
                         <li><a href="https://www.facebook.com/profile.php?id=100089703863418&locale=es_LA" target="_blank" rel="noopener noreferrer" className="text-white font-bold"><SiFacebook className="size-6 text-white bg-sky-700" /></a></li>
