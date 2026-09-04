@@ -9,11 +9,11 @@ function Vacantes() {
   return (
     <main id="vacantes" className="cuerpo-vacantes px-4 sm:px-8 pt-8 xl:px-24 lg:min-h-[680px] mx-auto flex flex-col justify-start lg:pt-0 scroll-mt-38">
 
-      <div className="encabezado-vacantes flex flex-col sm:flex-row justify-start items-start sm:items-center mb-4 sm:mb-11 xl:ml-[clamp(2rem,14.323vw,17.1875rem)] gap-0 sm:gap-[clamp(8rem,25.417vw,30.5rem)] px-0 sm:px-8">
+      <div className="encabezado-vacantes flex flex-row justify-between items-center mb-4 sm:mb-11 xl:ml-[clamp(2rem,14.323vw,17.1875rem)] gap-3 sm:gap-[clamp(8rem,25.417vw,30.5rem)] px-0 sm:px-8">
         
         <h2 className="text-sm md:text-3xl font-bold text-sky-700"><a className="underline decoration-pink-500 decoration-3 underline-offset-10">Exp</a>lora nuestras áreas</h2>
         
-        <a className="text-xs md:text-2xl font-semibold text-sky-700 flex gap-1.5 self-end sm:self-auto" href="#">
+        <a className="text-xs md:text-2xl font-semibold text-sky-700 flex gap-1.5 items-center" href="#">
           Ver todas las áreas <HiArrowNarrowRight className="size-8 text-sky-700"/>
         </a>
         
