@@ -126,7 +126,7 @@ function Testimonios() {
   });
 
   return (
-    <main id="testimonios" className="cuerpo-testimonio px-4 sm:px-8 lg:min-h-[780px] flex flex-col justify-start sm:pt-0 scroll-mt-35 xl:px-24">
+    <main id="testimonios" className="cuerpo-testimonio px-4 sm:px-8 lg:min-h-[780px] flex flex-col justify-start pt-8 scroll-mt-35 xl:px-24">
       <div className="cabecera-de-testimonios pl-4 pr-4 lg:pl-0 lg:pr-0 lg:ml-25.5">
         <h2 className="text-xl md:text-3xl font-bold mb-4 text-sky-700 w-full xl:translate-x-[clamp(0rem,14.688vw,11.75rem)]"><a className="underline decoration-pink-500 decoration-3 underline-offset-15">Lo q</a>ue dicen nuestros <span className="text-pink-500">talentos</span></h2>
       </div>
