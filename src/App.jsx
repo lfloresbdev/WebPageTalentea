@@ -8,8 +8,11 @@ import PieDePagina from "./components/layout/PieDePagina/PieDePagina";
 import Landing from './components/layout/Landing/Landing'
 import Widgets from './components/layout/WidgetsFlotantes/Widgets'
 import RevealWrapper from './components/ui/RevealWrapper'
+import { UsarEscalaPagina } from './hooks/UsarEscalaPagina'
 
 function App() {
+  UsarEscalaPagina()
+
   return (
     <>
       <CabeceraPagina/>

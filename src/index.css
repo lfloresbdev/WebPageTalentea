@@ -184,9 +184,15 @@
   }
 }
 
-@media (min-width: 1920px) {
+@media (min-width: 1280px) {
   html {
-    font-size: clamp(16px, 0.8333vw, 18.04px);
+    font-size: clamp(14px, calc(100vw / 1920 * 16px), 20px);
+  }
+}
+
+@media (orientation: landscape) and (max-width: 1919px) {
+  html {
+    zoom: calc(100vw / 1920px);
   }
 }
 

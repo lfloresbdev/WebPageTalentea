@@ -9,10 +9,8 @@ function Nosotros() {
         <div className="contenido-izquierdo lg:mb-[clamp(3rem,4.167vw,5rem)] lg:translate-x-[clamp(-6.375rem,-5.313vw,-4rem)] lg:translate-y-[clamp(-2.5rem,-2.083vw,-1.5rem)]">
             
             <div className="titulo-nosotros">
-                <h2 className="text-3xl lg:text-[clamp(2.25rem,2.5vw,3rem)] font-bold mb-8 text-sky-700 w-full lg:w-auto lg:whitespace-nowrap">
-                  <span className="hidden lg:inline">
-                    <a className="underline decoration-sky-700 decoration-4 underline-offset-15">¿Por q</a>ué elegir trabajar con <span className="text-pink-500">Talentea?</span>
-                  </span>
+                <h2 className="text-lg sm:text-3xl lg:text-[clamp(2.25rem,2.5vw,3rem)] font-bold mb-8 text-sky-700 w-full lg:w-auto lg:whitespace-nowrap">
+                    <a className="underline decoration-sky-700 decoration-4 underline-offset-8 lg:underline-offset-15">¿Por q</a>ué elegir trabajar con <span className="text-pink-500">Talentea?</span>
                 </h2>
             </div>
             
@@ -20,19 +18,19 @@ function Nosotros() {
                 
                 <ul className="text-sky-700 mb-8 w-auto space-y-3 mt-8 lg:mt-[clamp(2rem,3.333vw,4rem)]">
                     
-                    <li className="flex items-center gap-3 text-lg lg:text-[clamp(1.125rem,1.25vw,1.5rem)]">
+                    <li className="flex items-center gap-3 text-xs sm:text-lg lg:text-[clamp(1.125rem,1.25vw,1.5rem)]">
                         <FaCheckCircle className="size-9 text-pink-500 shrink-0" />
                         <span>Acceso a oportunidades en empresas líderes</span>
                     </li>
-                    <li className="flex items-center gap-3 text-lg lg:text-[clamp(1.125rem,1.25vw,1.5rem)]">
+                    <li className="flex items-center gap-3 text-xs sm:text-lg lg:text-[clamp(1.125rem,1.25vw,1.5rem)]">
                         <FaCheckCircle className="size-9 text-pink-500 shrink-0" />
                         <span>Acompañamiento en cada parte del proceso</span>
                     </li>
-                    <li className="flex items-center gap-3 text-lg lg:text-[clamp(1.125rem,1.25vw,1.5rem)]">
+                    <li className="flex items-center gap-3 text-xs sm:text-lg lg:text-[clamp(1.125rem,1.25vw,1.5rem)]">
                         <FaCheckCircle className="size-9 text-pink-500 shrink-0" />
                         <span>Desarrollo profesional y crecimiento constante</span>
                     </li>
-                    <li className="flex items-center gap-3 text-lg lg:text-[clamp(1.125rem,1.25vw,1.5rem)]">
+                    <li className="flex items-center gap-3 text-xs sm:text-lg lg:text-[clamp(1.125rem,1.25vw,1.5rem)]">
                         <FaCheckCircle className="size-9 text-pink-500 shrink-0" />
                         <span>Ambiente laboral basado en el respeto y la colaboración</span>
                     </li>
@@ -62,7 +60,7 @@ function Nosotros() {
         </div>
 
         <div className="contenido-derecho w-full lg:w-[clamp(14rem,18.75vw,22.5rem)] flex flex-col relative lg:absolute lg:right-[clamp(8rem,20.365vw,24.4375rem)] lg:top-[clamp(4rem,6.354vw,7.625rem)] z-10">
-            <img src={imagenNosotros} alt="Imagen de nosotros" className="w-full h-auto max-w-full mt-auto min-[2000px]:max-[2300px]:-translate-x-[221px]"/>
+            <img src={imagenNosotros} alt="Imagen de nosotros" className="w-full h-auto max-w-full mt-auto"/>
         </div>
 
     </main>
