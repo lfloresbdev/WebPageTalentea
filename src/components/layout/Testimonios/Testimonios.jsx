@@ -96,6 +96,7 @@ function Testimonios() {
                   </div>
 
                   <div className="absolute inset-0 flex flex-col items-center justify-center px-4 opacity-0 group-hover:opacity-100 transition-opacity duration-200 delay-100">
+                    <span className="absolute top-2 left-3 font-display text-7xl text-pink-400/20 leading-none select-none" aria-hidden="true">"</span>
                     <p className="text-white font-bold text-sm text-center">{t.nombre}</p>
                     <p className="text-pink-300 text-xs text-center mt-0.5">{t.area}</p>
                     <p className="text-white/90 text-xs italic text-center mt-2 leading-relaxed line-clamp-4">&ldquo;{t.testimonio}&rdquo;</p>
@@ -126,12 +127,12 @@ function Testimonios() {
   });
 
   return (
-    <main id="testimonios" className="cuerpo-testimonio px-4 sm:px-8 lg:min-h-[780px] flex flex-col justify-start pt-8 scroll-mt-35 xl:px-24">
-      <div className="cabecera-de-testimonios pl-4 pr-4 lg:pl-0 lg:pr-0 lg:ml-25.5">
-        <h2 className="text-xl md:text-3xl font-bold mb-6 text-sky-700 w-full xl:translate-x-[clamp(0rem,14.688vw,11.75rem)]"><a className="underline decoration-pink-500 decoration-3 underline-offset-15">Lo q</a>ue dicen nuestros <span className="text-pink-500">talentos</span></h2>
+    <main id="testimonios" className="cuerpo-testimonio w-full scroll-mt-20 px-4 py-12 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+      <div className="cabecera-de-testimonios mx-auto mb-6 w-full max-w-6xl">
+        <h2 className="text-2xl font-bold text-sky-700 sm:text-3xl lg:text-4xl">Lo que dicen nuestros <span className="text-pink-500">talentos</span></h2>
       </div>
 
-      <div className="relative mx-auto w-full max-w-[69.375rem] px-0 sm:px-10 lg:px-16">
+      <div className="relative mx-auto w-full max-w-5xl px-4 sm:px-10 lg:px-14">
         {currentPage > 0 && (
           <button
             onClick={prevPage}
@@ -178,19 +179,24 @@ function Testimonios() {
         ))}
       </div>
 
-      <div className="footer-testimonios mx-auto px-4 flex flex-col items-center sm:flex-row relative justify-center gap-4 sm:gap-10 mt-8 sm:mt-8">
-        <div className="bg-sky-700 w-full max-w-2xl lg:w-176.5 lg:h-59 rounded-lg p-6 relative">
+      <div className="footer-testimonios relative mx-auto mt-8 flex w-full max-w-5xl flex-col items-center justify-center gap-6 px-4 sm:flex-row sm:gap-8">
+        <div className="relative w-full max-w-2xl rounded-lg bg-sky-950 p-6">
           <div className="sm:hidden absolute top-4 right-1 size-16 z-10">
             <img src={iconoTalentea} alt="Icono Talentea" className="w-full h-full object-contain" />
           </div>
-          <h1 className="text-white font-bold text-xl lg:text-3xl w-full lg:w-87 mb-3 pr-14 sm:pr-0">¿Listos para su próximo desafío profesional?</h1>
-          <p className="text-white font-light text-sm w-full lg:w-74 mb-3 pr-14 sm:pr-0">Postula ahora y da el siguiente paso a tu carrera o experiencia laboral</p>
-          <a href="#landing" className="w-full sm:w-auto lg:w-48.5 group px-4 rounded font-bold bg-white border-2 border-sky-700 text-sky-700 hover:bg-sky-700 hover:text-white flex items-center justify-center whitespace-nowrap">
-            Postula Ahora
-            <IoIosArrowDropright className="pl-3 size-12 text-sky-700 group-hover:text-white" />
-          </a>
+          <h1 className="text-white font-bold text-xl lg:text-3xl w-full lg:w-87 mb-3 pr-14 sm:pr-0">¿Listo para tu próximo reto profesional?</h1>
+          <p className="text-white/70 font-light text-sm w-full lg:w-74 mb-4 pr-14 sm:pr-0">Postula ahora y da el siguiente paso en tu carrera. Miles de oportunidades te esperan.</p>
+          <div className="flex flex-wrap gap-3">
+            <a href="#landing" className="group px-4 py-2 rounded font-bold bg-pink-500 border-2 border-pink-500 text-white hover:bg-pink-600 hover:border-pink-600 flex items-center justify-center whitespace-nowrap transition-colors">
+              Postula Ahora
+              <IoIosArrowDropright className="pl-2 size-10 text-white" />
+            </a>
+            <a href="#vacantes" className="px-4 py-2 rounded font-bold border-2 border-white/40 text-white/80 hover:bg-white/10 flex items-center justify-center whitespace-nowrap transition-colors text-sm">
+              Ver Vacantes
+            </a>
+          </div>
         </div>
-        <div className="hidden sm:block size-44 lg:size-56 relative sm:-ml-12 lg:-ml-64 z-10">
+        <div className="relative z-10 hidden size-40 shrink-0 sm:block lg:size-48">
           <img src={iconoTalentea} alt="Icono Talentea" className="w-full h-full object-contain" />
         </div>
       </div>

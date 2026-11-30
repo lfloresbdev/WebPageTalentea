@@ -1,24 +1,42 @@
+import oficinaImg from '../../../assets/images/OficinaReclutamiento.jpg'
+
 function MisionVision() {
-    return (
-        <main id="mision-vision" className="cuerpo-testimonio px-4 sm:px-8 pt-8 lg:py-0 lg:min-h-[780px] flex flex-col items-center justify-start sm:justify-center scroll-mt-20 gap-6 sm:gap-8 xl:px-24">
-            <div className="mision text-center w-full max-w-4xl flex flex-col items-center mt-10 sm:mt-30">
-                <h2 className="text-2xl md:text-3xl font-bold mb-4 text-sky-700">Nuest<a className="underline decoration-sky-700 decoration-3 underline-offset-15">ra m</a>isión</h2>
-                <p className="text-neutral-600 text-lg lg:text-2xl mb-6 sm:mb-10 text-center sm:text-justify w-full max-w-2xl lg:w-150">Impulsamos el crecimiento de las organizaciones identificando y conectando talento con potencial, experiencia y compromiso, generando oportunidades que beneficien tanto a las empresas como a las personas.</p>
-            </div>
-            <div className="vision text-center w-full max-w-4xl flex flex-col items-center">
-                <h2 className="text-2xl md:text-3xl font-bold mb-4 text-sky-700">Nuest<a className="underline decoration-sky-700 decoration-3 underline-offset-15">ra v</a>isión</h2>
-                <p className="text-neutral-600 text-lg lg:text-2xl text-center sm:text-justify w-full max-w-2xl lg:w-150">Construir un futuro donde cada organización encuentre el talento que necesita y cada persona tenga la oportunidad de desarrollar su máximo potencial profesional.</p>
-            </div>
-            <p className="text-center mb-8 sm:mt-12">
-                <a
-                    href="#landing"
-                    className="inline-block text-base sm:text-lg font-semibold text-pink-500 hover:text-pink-600 hover:underline transition-all duration-300"
-                >
-                    ¿Listo para el próximo paso? Postula aquí →
-                </a>
-            </p>
-        </main>
-    );
+  return (
+    <main id="mision-vision" className="cuerpo-testimonio w-full scroll-mt-20">
+      {/* Cinematic photo band */}
+      <div className="relative h-48 w-full overflow-hidden sm:h-56">
+        <img
+          src={oficinaImg}
+          alt="Reclutamiento en acción"
+          className="h-full w-full object-cover object-center"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-sky-950/80 via-sky-900/60 to-sky-950/80" />
+        <div className="absolute inset-0 flex items-center justify-center">
+          <p className="text-center text-xs font-semibold uppercase tracking-[0.3em] text-sky-200/80">Propósito &amp; Dirección</p>
+        </div>
+      </div>
+
+      <div className="px-4 py-12 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+        <div className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-12">
+          <section className="mision max-w-2xl">
+            <h2 className="mb-4 text-2xl font-bold text-sky-700 sm:text-3xl">Nuestra <span className="underline decoration-sky-700 decoration-2 underline-offset-8">misión</span></h2>
+            <p className="text-base leading-relaxed text-neutral-600 sm:text-lg">Impulsamos el crecimiento de las organizaciones identificando y conectando talento con potencial, experiencia y compromiso, generando oportunidades que beneficien tanto a las empresas como a las personas.</p>
+          </section>
+
+          <section className="vision max-w-2xl">
+            <h2 className="mb-4 text-2xl font-bold text-sky-700 sm:text-3xl">Nuestra <span className="underline decoration-sky-700 decoration-2 underline-offset-8">visión</span></h2>
+            <p className="text-base leading-relaxed text-neutral-600 sm:text-lg">Construir un futuro donde cada organización encuentre el talento que necesita y cada persona tenga la oportunidad de desarrollar su máximo potencial profesional.</p>
+          </section>
+
+          <p className="text-center lg:col-span-2">
+            <a href="#landing" className="inline-block min-h-11 text-base font-semibold text-pink-500 transition-[color] duration-150 hover:text-pink-600 hover:underline sm:text-lg">
+              ¿Listo para el próximo paso? Postula aquí →
+            </a>
+          </p>
+        </div>
+      </div>
+    </main>
+  );
 }
 
 export default MisionVision;

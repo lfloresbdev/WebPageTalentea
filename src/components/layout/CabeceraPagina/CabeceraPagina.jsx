@@ -16,22 +16,23 @@ function CabeceraPagina() {
   };
 
   return (
-    <header className="sticky top-0 z-50 bg-sky-700 py-4 px-4 h-20 flex items-center gap-4 lg:gap-10 justify-between">
-      <div className="logo w-36 lg:w-50 lg:ml-45">
-        <img src={logoBlanco} alt="Logo de Talentea" className="max-w-full h-auto"/>
-      </div>
+    <header className="sticky top-0 z-50 h-20 bg-sky-700 px-4 sm:px-8 lg:px-12">
+      <div className="mx-auto flex h-full w-full max-w-6xl items-center justify-between gap-4">
+        <div className="logo w-36 shrink-0 lg:w-44">
+          <img src={logoBlanco} alt="Logo de Talentea" className="max-w-full h-auto"/>
+        </div>
 
-      <button
-        className="lg:hidden text-white p-2"
-        onClick={() => setMenuOpen(!menuOpen)}
-        aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}
-      >
-        {menuOpen ? <IoClose size={32}/> : <IoMenu size={32}/>}
-      </button>
+        <button
+          className="lg:hidden text-white p-2"
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}
+        >
+          {menuOpen ? <IoClose size={32}/> : <IoMenu size={32}/>}
+        </button>
 
-      <div className="hidden lg:flex gap-5 lg:gap-5 items-center text-center lg:mr-45">
-        <div className="navegacion">
-          <ul ref={ulRef} className="flex gap-5 lg:gap-5 relative py-3">
+        <div className="hidden lg:flex items-center gap-5 text-center">
+          <div className="navegacion">
+            <ul ref={ulRef} className="relative flex gap-5 py-3">
             {navItems.map((item, index) => (
               <li
                 key={index}
@@ -49,9 +50,10 @@ function CabeceraPagina() {
               style={{ width: indicatorStyle.width, left: indicatorStyle.left }}
             />
           </ul>
-        </div>
-        <div className="boton-postula">
-          <a href="#landing" className="bg-pink-500 text-white font-bold py-2.5 px-6 rounded-3xl hover:bg-pink-600 active:scale-95 transition-all animate-cta-pulse whitespace-nowrap">POSTULA AHORA</a>
+          </div>
+          <div className="boton-postula">
+            <a href="#landing" className="bg-pink-500 text-white font-bold py-2.5 px-6 rounded-3xl hover:bg-pink-600 active:scale-95 transition-all animate-cta-pulse whitespace-nowrap">POSTULA AHORA</a>
+          </div>
         </div>
       </div>
 

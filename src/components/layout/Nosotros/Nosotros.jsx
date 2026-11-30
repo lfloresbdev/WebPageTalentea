@@ -1,68 +1,70 @@
 import { FaCheckCircle } from "react-icons/fa";
 import { IoIosArrowDropright } from "react-icons/io";
-import imagenNosotros from '../../../assets/images/ImagenDeNosotros.png.jpeg'
+import equipoTalentea from '../../../assets/images/EquipoTalentea.jpg'
 
 function Nosotros() {
   return (
-    <main id="nosotros" className="cuerpo-nosotros w-full lg:min-h-[580px] xl:px-24 px-4 sm:px-8 pt-8 mx-auto flex flex-col lg:flex-row relative items-center justify-center gap-6 lg:gap-[clamp(1.5rem,2.083vw,2.5rem)] scroll-mt-50 lg:pt-0">
-        
-        <div className="contenido-izquierdo lg:mb-[clamp(3rem,4.167vw,5rem)] lg:translate-x-[clamp(-6.375rem,-5.313vw,-4rem)] lg:translate-y-[clamp(-2.5rem,-2.083vw,-1.5rem)]">
-            
-            <div className="titulo-nosotros">
-                <h2 className="text-lg sm:text-3xl lg:text-[clamp(2.25rem,2.5vw,3rem)] font-bold mb-8 text-sky-700 w-full lg:w-auto lg:whitespace-nowrap">
-                    <a className="underline decoration-sky-700 decoration-4 underline-offset-8 lg:underline-offset-15">¿Por q</a>ué elegir trabajar con <span className="text-pink-500">Talentea?</span>
-                </h2>
-            </div>
-            
-            <div className="lista-nosotros">
-                
-                <ul className="text-sky-700 mb-8 w-auto space-y-3 mt-8 lg:mt-[clamp(2rem,3.333vw,4rem)]">
-                    
-                    <li className="flex items-center gap-3 text-xs sm:text-lg lg:text-[clamp(1.125rem,1.25vw,1.5rem)]">
-                        <FaCheckCircle className="size-9 text-pink-500 shrink-0" />
-                        <span>Acceso a oportunidades en empresas líderes</span>
-                    </li>
-                    <li className="flex items-center gap-3 text-xs sm:text-lg lg:text-[clamp(1.125rem,1.25vw,1.5rem)]">
-                        <FaCheckCircle className="size-9 text-pink-500 shrink-0" />
-                        <span>Acompañamiento en cada parte del proceso</span>
-                    </li>
-                    <li className="flex items-center gap-3 text-xs sm:text-lg lg:text-[clamp(1.125rem,1.25vw,1.5rem)]">
-                        <FaCheckCircle className="size-9 text-pink-500 shrink-0" />
-                        <span>Desarrollo profesional y crecimiento constante</span>
-                    </li>
-                    <li className="flex items-center gap-3 text-xs sm:text-lg lg:text-[clamp(1.125rem,1.25vw,1.5rem)]">
-                        <FaCheckCircle className="size-9 text-pink-500 shrink-0" />
-                        <span>Ambiente laboral basado en el respeto y la colaboración</span>
-                    </li>
-                
-                </ul>
+    <main id="nosotros" className="cuerpo-nosotros w-full scroll-mt-20 px-4 py-12 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+      <div className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-16">
+        <div className="contenido-izquierdo">
+          <h2 className="mb-6 text-2xl font-bold text-sky-700 sm:text-3xl lg:text-4xl">
+            <a className="underline decoration-sky-700 decoration-4 underline-offset-8">¿Por qué</a> elegir trabajar con <span className="text-pink-500">Talentea?</span>
+          </h2>
 
-            </div>
-            
-            <p className="text-left mb-6">
-                <a
-                    href="#landing"
-                    className="inline-block text-base sm:text-lg font-semibold text-pink-500 hover:text-pink-600 hover:underline transition-all duration-300"
-                >
-                    ¿Listo para el próximo paso? Postula aquí →
-                </a>
-            </p>
+          <ul className="mb-7 mt-6 space-y-4 text-base text-sky-700 sm:text-lg">
+            <li className="flex items-start gap-3">
+              <FaCheckCircle className="mt-1 size-6 shrink-0 text-pink-500 sm:size-7" />
+              <span>Acceso a oportunidades en empresas líderes</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <FaCheckCircle className="mt-1 size-6 shrink-0 text-pink-500 sm:size-7" />
+              <span>Acompañamiento en cada parte del proceso</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <FaCheckCircle className="mt-1 size-6 shrink-0 text-pink-500 sm:size-7" />
+              <span>Desarrollo profesional y crecimiento constante</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <FaCheckCircle className="mt-1 size-6 shrink-0 text-pink-500 sm:size-7" />
+              <span>Ambiente laboral basado en el respeto y la colaboración</span>
+            </li>
+          </ul>
 
-            <div className="boton-nosotros">
+          <p className="mb-6">
+            <a
+              href="#landing"
+              className="inline-block text-base font-semibold text-pink-500 transition-all duration-300 hover:text-pink-600 hover:underline sm:text-lg"
+            >
+              ¿Listo para el próximo paso? Postula aquí →
+            </a>
+          </p>
 
-                <a href="#testimonios" className="w-full sm:w-60 group px-4 rounded font-bold bg-pink-500 border-2 border-pink-500 text-white hover:bg-pink-600 hover:text-white active:scale-95 transition-all flex items-center justify-center">
-                    Conocenos más
-                    <IoIosArrowDropright className="pl-3 size-12 text-white group-hover:text-white"/>
-                </a>
-            
-            </div>
-        
+          <a href="#testimonios" className="boton-nosotros group flex min-h-12 w-full items-center justify-center rounded border-2 border-pink-500 bg-pink-500 px-4 font-bold text-white transition-[transform,background-color,border-color] duration-150 hover:bg-pink-600 active:scale-[0.97] sm:w-60">
+            Conocenos más
+            <IoIosArrowDropright className="size-10 pl-3 text-white"/>
+          </a>
         </div>
 
-        <div className="contenido-derecho w-full lg:w-[clamp(14rem,18.75vw,22.5rem)] flex flex-col relative lg:absolute lg:right-[clamp(8rem,20.365vw,24.4375rem)] lg:top-[clamp(4rem,6.354vw,7.625rem)] z-10">
-            <img src={imagenNosotros} alt="Imagen de nosotros" className="w-full h-auto max-w-full mt-auto"/>
+        <div className="contenido-derecho w-full max-w-lg justify-self-center">
+          <div className="group relative overflow-hidden rounded-2xl shadow-[0_24px_48px_-8px_rgba(3,105,161,0.3)] ring-1 ring-sky-200/40" style={{aspectRatio: '3/4'}}>
+            <img
+              src={equipoTalentea}
+              alt="Equipo Talentea"
+              className="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-sky-950/75 via-sky-950/15 to-transparent" />
+            {/* Floating accent top-right */}
+            <div className="absolute right-4 top-4 rounded-xl bg-pink-500/90 px-3 py-2 text-center backdrop-blur-sm">
+              <p className="text-lg font-black leading-none text-white">3</p>
+              <p className="text-[9px] font-semibold uppercase tracking-wide text-pink-100">Fundadores</p>
+            </div>
+            <div className="absolute bottom-0 left-0 right-0 p-5">
+              <p className="text-xs font-semibold uppercase tracking-widest text-pink-300">Nuestro equipo</p>
+              <p className="mt-1 text-lg font-bold text-white">El talento detrás de Talentea</p>
+            </div>
+          </div>
         </div>
-
+      </div>
     </main>
   );
 }
